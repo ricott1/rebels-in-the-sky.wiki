@@ -4,9 +4,9 @@ Welcome to Rebels in the sky. In this page I will explain the process of creatin
 
 1. To create a crew and start a new game, select the `New Game` option from the splash screen;
 2. Type in the team's and spaceship's name. To confirm a choice press 'Enter', to go back press 'Backspace';
-3. Select the team's home planet. Different planets host different populations;
+3. Select the team's home planet. Different planets host different populations and hence give different options for the initial free pirates. During the game, it is always possible to teleport back to your home planet, immediately and at no cost, so choose wisely;
 4. Select the jersey style and team's colors;
-5. Choose the starting spaceship. Different spaceships have different qualities, some are better to transport a lot of resources, others are better to shoot down asteroids. See more details in the [spaceships section]();
+5. Choose the starting spaceship. Different spaceships have different qualities, some are better to transport a lot of resources, others are better to shoot down asteroids. See more details in the [spaceships section](spaceships);
 6. Pick 5 pirates that will form your initial crew. Remember to check your remaining balance!
 7. Confirm your choices and start your own story!
 
