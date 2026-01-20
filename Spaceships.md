@@ -1,1 +1,1 @@
-There are 3 available spaceships.
+There are 3 available spaceships at the starts:
