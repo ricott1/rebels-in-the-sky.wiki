@@ -5,10 +5,10 @@ Rebels in the sky (RIS) is pretty much open to any interpretation of the word 'g
 
 2. Hire a couple free pirates from the Pirates panel;
 3. Play games at least once a day. You can setup an option in your Own Team panel to auto-accept local challenges. If you do, your team will automatically play with other teams;
-<img width="644" height="327" alt="Screenshot 2026-01-20 at 21 01 02" src="https://github.com/user-attachments/assets/e206a009-79c0-47b8-853d-864cf28bb630" />
+<img width="325" height="165" alt="Screenshot 2026-01-20 at 21 01 02" src="https://github.com/user-attachments/assets/e206a009-79c0-47b8-853d-864cf28bb630" />
 
 4. Go on more space adventures and find some asteroids. It's a good idea to find them around different planets. To reach more planets, try to get a pirate with the special trait 'Spugna' and set it as pilot. Then try to make them drunk while traveling, something nice could happen...
-<img width="490" height="412" alt="Screenshot 2026-01-20 at 21 00 11" src="https://github.com/user-attachments/assets/540042ea-acdc-46bd-bd5b-ce7567938e43" />
+<img width="196" height="412" alt="Screenshot 2026-01-20 at 21 00 11" src="https://github.com/user-attachments/assets/540042ea-acdc-46bd-bd5b-ce7567938e43" />
 
 5. Build teleportation pads on your asteroids to be able to travel fast across the galaxy;
 6. Build a space cove on one of your asteroids and start organizing tournaments!
