@@ -1,7 +1,7 @@
 Rebels in the sky (RIS) is pretty much open to any interpretation of the word 'game', meaning that there is no correct way of playing it. The overarching goal is to get a good crew of basketball pirates, and these are some good first steps to try to get to that:
 
 1. Go on space adventures to gather resources to sell at the market;
-<img width="1295" height="329" alt="Screenshot 2026-01-20 at 21 01 43" src="https://github.com/user-attachments/assets/1f1a4577-e748-46e0-a56a-ddb8344dbc3e" />
+<img width="647" height="165" alt="Screenshot 2026-01-20 at 21 01 43" src="https://github.com/user-attachments/assets/1f1a4577-e748-46e0-a56a-ddb8344dbc3e" />
 
 2. Hire a couple free pirates from the Pirates panel;
 3. Play games at least once a day. You can setup an option in your Own Team panel to auto-accept local challenges. If you do, your team will automatically play with other teams;
