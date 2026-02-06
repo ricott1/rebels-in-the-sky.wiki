@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space adventures - Rebels in the Sky Wiki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="nav-title" href="index.html">Rebels in the Sky</a>
+  <a href="Asteroids.html">Asteroids</a>
+  <a href="Creating-a-crew.html">Creating a crew</a>
+  <a href="Crew-roles.html">Crew roles</a>
+  <a href="First-steps.html">First steps</a>
+  <a href="Pirates-and-traits.html">Pirates and traits</a>
+  <a href="Resources-and-trading.html">Resources and trading</a>
+  <a href="Space-adventures.html" class="active">Space adventures</a>
+  <a href="Spaceships.html">Spaceships</a>
+</nav>
+<main>
+<p>Space adventures can be started from your team panel, in the &#39;info&#39; subpanel.</p>
+<p><img src="https://github.com/user-attachments/assets/633ee8d7-0cea-46bd-923b-3e88ba8a8931" alt="image"></p>
+<p>Space adventures are an easy way to bootstrap your crew. You can collect resources which can be later sold in the market, and by surviving only a couple minutes, your crew may discover asteroids to settle in.</p>
+<h2>Controls</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Arrow keys</td>
+<td>Move your spaceship</td>
+</tr>
+<tr>
+<td><code>z</code></td>
+<td>Shoot</td>
+</tr>
+<tr>
+<td><code>a</code></td>
+<td>Toggle autofire</td>
+</tr>
+<tr>
+<td><code>s</code></td>
+<td>Toggle shield</td>
+</tr>
+<tr>
+<td><code>r</code></td>
+<td>Release scraps (jettison cargo to free up space)</td>
+</tr>
+<tr>
+<td><code>x</code></td>
+<td>Return to base (end the adventure)</td>
+</tr>
+</tbody></table>
+<h2>How it works</h2>
+<p>You fly your spaceship through an asteroid field, destroying asteroids to collect resource fragments. A collector magnet around your ship automatically pulls nearby fragments into your cargo hold.</p>
+<p>The adventure starts easy with a handful of asteroids, but difficulty increases every second. 
+After <strong>90 seconds</strong>, a large asteroid can spawn. You can land on it and claim it for your crew by getting the spaceship in touch with it.
+After about <strong>2 minutes</strong>, an enemy spaceship will appear and start hunting you. </p>
+<p>If your ship&#39;s durability reaches 0, the hull is breached and <strong>all resources in your cargo are lost</strong>. You can press <code>x</code> at any time to return to base safely with whatever you&#39;ve collected.</p>
+<h2>Loot</h2>
+<p>Destroying asteroids drops fragments that you can collect:</p>
+<table>
+<thead>
+<tr>
+<th>Fragment</th>
+<th>Color</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Scraps</td>
+<td>Silver</td>
+<td>All asteroids (common drop)</td>
+</tr>
+<tr>
+<td>Gold</td>
+<td>Yellow</td>
+<td>Huge asteroids and enemy ships (rarer)</td>
+</tr>
+</tbody></table>
+<p>Enemy ships drop significantly more loot when destroyed: 4-8 Gold and 10-16 Scraps.</p>
+<p>Fragments disappear after 10 seconds if not collected, so stay close to what you destroy. Your cargo hold has limited space, so keep an eye on storage. Carrying more cargo also makes your ship slower and burns more fuel.</p>
+<h2>How spaceship upgrades affect adventures</h2>
+<p>Your <a href="Spaceships.html">spaceship</a> components directly determine how your ship performs in adventures:</p>
+<h3>Hull</h3>
+<p>Determines your ship&#39;s <strong>durability</strong> (health points). When durability hits 0, the adventure ends and all collected resources are lost. Larger hulls take more hits but are slightly slower.</p>
+<h3>Engine</h3>
+<p>Affects your <strong>movement speed</strong> and <strong>fuel consumption</strong>. Better engines make you faster and more agile, but burn fuel quicker. Running out of fuel means you can only drift with inertia and can&#39;t accelerate.</p>
+<h3>Charge Unit</h3>
+<p>Powers both your weapons and shield. A larger charge unit means:</p>
+<ul>
+<li>More shots before needing to recharge</li>
+<li>Longer shield uptime</li>
+<li>When charge hits 0, the ship enters a recharging state where weapons, shield, and the collector magnet are all temporarily disabled</li>
+</ul>
+<h3>Shield Generator</h3>
+<p>When toggled on, the shield absorbs incoming damage:</p>
+<ul>
+<li><strong>Small shield</strong>: 30% damage reduction</li>
+<li><strong>Medium shield</strong>: 60% damage reduction</li>
+</ul>
+<p>The shield has its own durability and drains charge while active (3.15 charge/sec). If the shield breaks, it must fully recharge before you can toggle it back on.</p>
+<h3>Shooter System</h3>
+<p>Determines your <strong>damage output</strong> and <strong>fire rate</strong>. Better shooters hit harder and can fire more shots per second. Multiple shooting points fire simultaneously, so a quadruple shooter puts out serious firepower. Your Engineer&#39;s Weapons bonus further multiplies projectile damage.</p>
+<h3>Storage Module</h3>
+<p>More storage lets you carry more loot home, but every unit of cargo in your hold <strong>slows you down</strong> and <strong>increases fuel consumption</strong>. If you&#39;re getting overwhelmed, you can press <code>r</code> to jettison scraps and lighten the load.</p>
+<h2>Tips</h2>
+<ul>
+<li>Toggle autofire (<code>a</code>) early so you can focus on dodging;</li>
+<li>The shield is powerful but drains charge fast. Use it in short bursts against heavy damage, not as a permanent barrier;</li>
+<li>Watch your charge meter. If it empties, you lose weapons, shield, and your collector magnet all at once;</li>
+<li>Don&#39;t get greedy. Press <code>x</code> to return to base before your durability gets too low;</li>
+<li>Enemy ships drop the best loot, but they&#39;re dangerous. A good shield and shooter make the fight much easier;</li>
+<li>Surviving past 2 minutes gives you a chance to discover asteroids, which is one of the most valuable things in the game.</li>
+</ul>
+</main>
+</body>
+</html>
