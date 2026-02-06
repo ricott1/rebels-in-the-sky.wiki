@@ -7,6 +7,7 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 OUT_DIR="$SCRIPT_DIR/html"
 
 mkdir -p "$OUT_DIR"
+rm -f "$OUT_DIR"/*.html
 
 # Convert images to webp
 if [ -d "$SCRIPT_DIR/images" ]; then
@@ -18,10 +19,12 @@ if [ -d "$SCRIPT_DIR/images" ]; then
   done
 fi
 
-# Collect page names for navigation
-PAGES=()
+# Collect page names for navigation (pinned pages first, rest alphabetical)
+PAGES=("Creating-a-crew" "First-steps")
 for file in "$SCRIPT_DIR"/*.md; do
   basename="$(basename "$file" .md)"
+  [ "$basename" = "Creating-a-crew" ] && continue
+  [ "$basename" = "First-steps" ] && continue
   PAGES+=("$basename")
 done
 

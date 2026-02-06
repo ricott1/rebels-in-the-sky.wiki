@@ -1,13 +1,56 @@
-![image](https://github.com/user-attachments/assets/43cedf4b-30e3-45aa-bd93-066764db4bd2)
+To start a new game, select **New Game** from the splash screen. You'll walk through a series of steps to build your crew from scratch.
 
-Welcome to Rebels in the sky. In this page I will explain the process of creating a new crew.
+## 1. Name Your Team and Ship
 
-1. To create a crew and start a new game, select the `New Game` option from the splash screen;
-2. Type in the team's and spaceship's name. To confirm a choice press 'Enter', to go back press 'Backspace';
-3. Select the team's home planet. Different planets host different populations and hence give different options for the initial free pirates. During the game, it is always possible to teleport back to your home planet, immediately and at no cost, so choose wisely;
-4. Select the jersey style and team's colors;
-5. Choose the starting spaceship. Different spaceships have different qualities, some are better to transport a lot of resources, others are better to shoot down asteroids. See more details in the [spaceships section](spaceships);
-6. Pick 5 pirates that will form your initial crew. Remember to check your remaining balance, but don't worry about saving any money now, after creating the crew you will start over with 0 satoshis no matter how much you spent.
-7. Confirm your choices and start your own story!
+Type a name for your team and then for your spaceship. Names must be between 3 and 12 characters. Press **Enter** to confirm, **Backspace** to go back.
 
-<img width="1728" alt="Screenshot 2024-11-25 at 23 13 13" src="https://github.com/user-attachments/assets/d2410d7f-a407-46ca-bddc-8a576fcb4b41">
+## 2. Choose a Home Planet
+
+Pick the planet where your crew will start. Different planets host different populations, which determines the pool of pirates available for your initial roster. You can always teleport back to your home planet instantly and for free, so consider this a permanent base.
+
+## 3. Design Your Jersey
+
+Choose from 5 jersey styles and customize your team colors:
+
+| Style |
+|---|
+| Classic |
+| Stripe |
+| Fancy |
+| Gilet |
+| Horizontal |
+
+Use **r**/**g**/**b** to cycle forward through color presets for each channel (Red, Green, Blue) and **R**/**G**/**B** to cycle backward. There are 35 color presets per channel, so you have plenty of combinations to work with.
+
+A sixth style (Pirate) can be unlocked later in the game.
+
+## 4. Pick a Spaceship
+
+Choose one of three starting spaceships:
+
+| Ship | Engine | Highlights |
+|---|---|---|
+| Bresci | Single | Cheapest option, minimal features |
+| Orwell | Single | Mid-range, standard hull |
+| Ibarruri | Double | Better engines, more mobility |
+
+All ships start with a full fuel tank, no storage unit, no shield, and no shooter. You'll upgrade these later — see [Spaceships](Spaceships) for details.
+
+## 5. Hire Your Starting Pirates
+
+You begin with a budget of **120,000 satoshi** to hire exactly **5 pirates** from the population on your home planet. Pirates are sorted by hire cost (highest first).
+
+Your remaining balance is shown on screen and updates as you select pirates. It turns red if you overspend — you can't proceed with a negative balance. Whatever satoshi you don't spend is lost, so **spend all of it**. After creation your balance resets to 0 regardless.
+
+Don't overthink this — grab pirates that cover a spread of skills. You can always hire more later.
+
+## 6. Confirm and Start
+
+Review your choices and confirm. Your crew is created with:
+
+- 5 pirates with [roles](Crew-roles) auto-assigned (Captain, Pilot, Doctor, Engineer, and Mozzo) based on their best skill bonuses
+- Your selected spaceship with a full fuel tank
+- 0 satoshi (balance resets after creation)
+- Home location on your chosen planet
+
+A short tutorial popup will appear to get you oriented. From here, check [First steps](First-steps) for what to do next.

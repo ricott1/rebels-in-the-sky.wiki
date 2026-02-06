@@ -1,14 +1,48 @@
-Rebels in the sky (RIS) is pretty much open to any interpretation of the word 'game', meaning that there is no correct way of playing it. The overarching goal is to get a good crew of basketball pirates, and these are some good first steps to try to get to that:
+Rebels in the sky is pretty open-ended — there's no single correct way to play. The overarching goal is to build a strong crew of basketball pirates, travel the galaxy, and eventually host your own tournaments. Here's a roadmap to get you started.
 
-1. Go on [Space adventures](../Space-adventures) to gather resources to sell at the market;
-<img width="647" height="165" alt="Screenshot 2026-01-20 at 21 01 43" src="https://github.com/user-attachments/assets/1f1a4577-e748-46e0-a56a-ddb8344dbc3e" />
+## 1. Run a Space Adventure
 
-2. Hire a couple free pirates from the Pirates panel;
-3. Play games at least once a day. You can setup an option in your Own Team panel to auto-accept local challenges. If you do, your team will automatically play with other teams;
-<img width="325" height="165" alt="Screenshot 2026-01-20 at 21 01 02" src="https://github.com/user-attachments/assets/e206a009-79c0-47b8-853d-864cf28bb630" />
+Your first priority is gathering [resources](Resources-and-trading). Head to your team panel's info subpanel and launch a [space adventure](Space-adventures). Destroy asteroids to collect Scraps and Gold, which you can sell at the local market for Satoshi.
 
-4. Go on more [Space adventures](../Space-adventures) and find some asteroids. It's a good idea to find them around different planets. To reach more planets, try to get a pirate with the special trait 'Spugna' and set it as pilot. Then try to make them drunk while traveling, something nice could happen...
-<img width="196" height="165" alt="Screenshot 2026-01-20 at 21 00 11" src="https://github.com/user-attachments/assets/540042ea-acdc-46bd-bd5b-ce7567938e43" />
+Don't worry about surviving long at first — even a short run will net you useful materials. Press `x` to return to base before your ship gets destroyed, or you'll lose everything in your cargo hold.
 
-5. Build teleportation pads on your asteroids to be able to travel fast across the galaxy;
-6. Build a space cove on one of your asteroids and start organizing tournaments!
+## 2. Hire Some Pirates
+
+Check the Pirates panel for free agents on the planet you're orbiting. Early on, don't overthink it — grab a few pirates that fill gaps in your roster. 
+
+You need at least 5 pirates to play games, but having more pirates guarantees you have some extra players during a game, so fill up your crew as soon as you can afford it.
+
+## 3. Assign Crew Roles
+
+Once you have a few pirates, assign them to [crew roles](Crew-roles). The key early roles are:
+
+- **Captain**: Pick someone with high Charisma for better trade prices and reputation
+- **Pilot**: High Vision and Quickness help with exploration and travel speed
+- **Doctor**: Speeds up training and tiredness recovery
+- **Engineer**: Reduces upgrade build times and boosts weapon damage in adventures
+
+Don't leave pirates as Mozzos if you have open role slots — even a mediocre pirate in a role is better than an empty one.
+
+## 4. Play Games
+
+Basketball games are the core of the experience. Check the [Games](Games) page for details on positions, tactics, and how matches play out. You can challenge nearby teams or set up **auto-accept** in your Own Team panel so your crew automatically plays local challenges. Try to play at least once a day — games build your team's reputation, which affects hiring costs and tournament invites.
+
+## 5. Explore and Find Asteroids
+
+Go on more [space adventures](Space-adventures) and try to survive past **90 seconds**. After that point, a large asteroid can spawn — fly into it to claim it for your crew. You can own up to 7 [asteroids](Asteroids), and it's smart to find them around different planets to spread your reach across the galaxy.
+
+## 6. Build Teleportation Pads
+
+Once you own an asteroid, prioritize building a **Teleportation Pad** on it. This lets you teleport instantly from anywhere in the galaxy to that asteroid for just 1 Rum per crew member. Combined with asteroids near different planets, this creates a fast travel network that saves enormous amounts of time and fuel.
+
+## 7. Work Toward a Space Cove
+
+The endgame goal is building a **Space Cove** on one of your asteroids. It's expensive (180,000 Satoshi, 220 Scraps, 100 Gold) and takes 3 days, but it opens your asteroid to other players and lets you host tournaments.
+
+## Tips
+
+- Sell Scraps and Gold at the market early on. Prices vary by planet, so check before selling;
+- Keep some Rum in stock — you'll need it for teleportation and morale boosts;
+- A pirate with the **Spugna** trait makes a great Pilot. Get them drunk while traveling and something unexpected might happen;
+- Set a [training focus](Pirates-and-traits#training) from your team panel to improve your crew's skills over time;
+- Upgrade your [spaceship](Spaceships) as resources allow. An engine upgrade speeds up travel, while a shooter and charge unit help you survive longer in adventures.

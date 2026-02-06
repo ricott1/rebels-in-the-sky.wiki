@@ -4,15 +4,15 @@ Pirates are the core of your crew. They come from different populations across t
 
 The galaxy is home to seven populations. Each has a different lifespan, which affects how long a pirate stays in their prime and how much you can get out of them before they retire.
 
-| Population | Age Range | Best Skills |
-|-----------|-----------|-------------|
-| Human | 16-65 | Balanced, regional height variations |
-| Yardalaim | 35-120 | Strength, Brawl |
-| Polpett | 14-41 | Aggression, Steal |
-| Juppa | 50-110 | Long Range |
-| Galdari | 80-270 | Vision, Charisma, Steal |
-| Pupparoll | 6-45 | Vertical, Rebounds, Brawl |
-| Octopulp | 3-18 | Close Range, Steal, Brawl |
+| Population | | Age Range | Best Skills |
+|-----------|---|-----------|-------------|
+| Human | ![Human](images/human.png) | 16-65 | Balanced, regional height variations |
+| Yardalaim | ![Yardalaim](images/yardalaim.png) | 35-120 | Strength, Brawl |
+| Polpett | ![Polpett](images/polpett.png) | 14-41 | Aggression, Steal |
+| Juppa | ![Juppa](images/juppa.png) | 50-110 | Long Range |
+| Galdari | ![Galdari](images/galdari.png) | 80-270 | Vision, Charisma, Steal |
+| Pupparoll | ![Pupparoll](images/pupparoll.png) | 6-45 | Vertical, Rebounds, Brawl |
+| Octopulp | ![Octopulp](images/octopulp.png) | 3-18 | Close Range, Steal, Brawl |
 
 A pirate's age affects their hiring cost: younger pirates (relative to their population's lifespan) are more expensive because you'll get more years out of them. Pirates hit peak performance at about 70% of their lifespan.
 
