@@ -14,3 +14,4 @@ Rebels in the sky is an offline-first game, meaning that it works nice and well 
 - [Resources and trading](Resources-and-trading)
 - [Spaceships](Spaceships)
 - [Space adventures](Space-adventures)
+- [Asteroids](Asteroids)

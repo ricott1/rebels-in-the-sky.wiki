@@ -4,15 +4,15 @@ Pirates are the core of your crew. They come from different populations across t
 
 The galaxy is home to seven populations. Each has a different lifespan, which affects how long a pirate stays in their prime and how much you can get out of them before they retire.
 
-| Population | Min Age | Max Age | Notes |
-|-----------|---------|---------|-------|
-| Human | 16 | 65 | Most common, found across many planets. Regional variants include Italian, German, Spanish, Greek, Nigerian, Indian, Euskadi, Kurdish, Palestinian, and Japanese |
-| Yardalaim | 35 | 120 | Green-skinned, long-lived |
-| Polpett | 14 | 41 | Red-skinned, quick to mature |
-| Juppa | 50 | 110 | Blue-skinned, steady lifespan |
-| Galdari | 80 | 270 | Yellow-skinned, longest-living population in the galaxy |
-| Pupparoll | 6 | 45 | Rainbow chameleons, can start playing very young |
-| Octopulp | 3 | 18 | Purple-blue, shortest lifespan but mature fast |
+| Population | Age Range | Best Skills |
+|-----------|-----------|-------------|
+| Human | 16-65 | Balanced, regional height variations |
+| Yardalaim | 35-120 | Strength, Brawl |
+| Polpett | 14-41 | Aggression, Steal |
+| Juppa | 50-110 | Long Range |
+| Galdari | 80-270 | Vision, Charisma, Steal |
+| Pupparoll | 6-45 | Vertical, Rebounds, Brawl |
+| Octopulp | 3-18 | Close Range, Steal, Brawl |
 
 A pirate's age affects their hiring cost: younger pirates (relative to their population's lifespan) are more expensive because you'll get more years out of them. Pirates hit peak performance at about 70% of their lifespan.
 
