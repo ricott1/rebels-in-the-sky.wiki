@@ -6,3 +6,11 @@ Welcome to the Rebels in the sky wiki! If you are checking this out, that's a gr
 
 Rebels in the sky is an offline-first game, meaning that it works nice and well with no internet connection. However, some features like trading and playing games with other players require to be at least briefly online to connect to the P2P network and coordinate.
 
+### Guides
+- [Creating a crew](Creating-a-crew)
+- [First steps](First-steps)
+- [Crew roles](Crew-roles)
+- [Pirates and traits](Pirates-and-traits)
+- [Resources and trading](Resources-and-trading)
+- [Spaceships](Spaceships)
+- [Space adventures](Space-adventures)
