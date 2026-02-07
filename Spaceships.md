@@ -1,52 +1,37 @@
 There are 3 available spaceships at the start:
 
-## Bresci (Shuttle)
+<table>
+  <tr><th colspan="2">Bresci (Shuttle)</th><td rowspan="9" valign="top"><img src="images/bresci.png" alt="Bresci"><br><br>A nimble and lightweight shuttle. The Bresci starts bare-bones with no shield, no weapons, and no extra storage, but its small hull makes it the fastest starting ship. A good choice if you want to prioritize speed and plan to upgrade components yourself over time.</td></tr>
+  <tr><td><b>Hull</b></td><td>Small</td></tr>
+  <tr><td><b>Engine</b></td><td>Single</td></tr>
+  <tr><td><b>Crew capacity</b></td><td>7</td></tr>
+  <tr><td><b>Storage</b></td><td>2,100</td></tr>
+  <tr><td><b>Fuel tank</b></td><td>110</td></tr>
+  <tr><td><b>Durability</b></td><td>16</td></tr>
+  <tr><td><b>Speed</b></td><td>1.25x</td></tr>
+</table>
 
-![Bresci](images/bresci.png)
+<table>
+  <tr><th colspan="2">Orwell (Pincher)</th><td rowspan="9" valign="top"><img src="images/orwell.png" alt="Orwell"><br><br>A sturdy Pincher with a large fuel tank relative to its starting configuration. Like the Bresci, the Orwell starts with no shield or weapons, but it has more crew capacity, more durability, and significantly more fuel, making it better suited for long-distance travel right away.</td></tr>
+  <tr><td><b>Hull</b></td><td>Standard</td></tr>
+  <tr><td><b>Engine</b></td><td>Single</td></tr>
+  <tr><td><b>Crew capacity</b></td><td>8</td></tr>
+  <tr><td><b>Storage</b></td><td>2,000</td></tr>
+  <tr><td><b>Fuel tank</b></td><td>300</td></tr>
+  <tr><td><b>Durability</b></td><td>18</td></tr>
+  <tr><td><b>Speed</b></td><td>1.15x</td></tr>
+</table>
 
-| | |
-|-|-|
-| **Hull** | Small |
-| **Engine** | Single |
-| **Crew capacity** | 7 |
-| **Storage** | 2,100 |
-| **Fuel tank** | 110 |
-| **Durability** | 16 |
-| **Speed** | 1.25x |
-
-A nimble and lightweight shuttle. The Bresci starts bare-bones with no shield, no weapons, and no extra storage, but its small hull makes it the fastest starting ship. A good choice if you want to prioritize speed and plan to upgrade components yourself over time.
-
-## Orwell (Pincher)
-
-![Orwell](images/orwell.png)
-
-| | |
-|-|-|
-| **Hull** | Standard |
-| **Engine** | Single |
-| **Crew capacity** | 8 |
-| **Storage** | 2,000 |
-| **Fuel tank** | 300 |
-| **Durability** | 18 |
-| **Speed** | 1.15x |
-
-A sturdy Pincher with a large fuel tank relative to its starting configuration. Like the Bresci, the Orwell starts with no shield or weapons, but it has more crew capacity, more durability, and significantly more fuel, making it better suited for long-distance travel right away.
-
-## Ibarruri (Jester)
-
-![Ibarruri](images/ibarruri.png)
-
-| | |
-|-|-|
-| **Hull** | Standard |
-| **Engine** | Double |
-| **Crew capacity** | 8 |
-| **Storage** | 1,800 |
-| **Fuel tank** | 400 |
-| **Durability** | 16 |
-| **Speed** | 1.05x |
-
-The Jester is the only starting ship with a double engine out of the box, giving it good thrust despite its moderate base speed. It has the largest fuel tank of the three starters and solid crew capacity, but the least cargo space. No shield or weapons at start.
+<table>
+  <tr><th colspan="2">Ibarruri (Jester)</th><td rowspan="9" valign="top"><img src="images/ibarruri.png" alt="Ibarruri"><br><br>The Jester is the only starting ship with a double engine out of the box, giving it good thrust despite its moderate base speed. It has the largest fuel tank of the three starters and solid crew capacity, but the least cargo space. No shield or weapons at start.</td></tr>
+  <tr><td><b>Hull</b></td><td>Standard</td></tr>
+  <tr><td><b>Engine</b></td><td>Double</td></tr>
+  <tr><td><b>Crew capacity</b></td><td>8</td></tr>
+  <tr><td><b>Storage</b></td><td>1,800</td></tr>
+  <tr><td><b>Fuel tank</b></td><td>400</td></tr>
+  <tr><td><b>Durability</b></td><td>16</td></tr>
+  <tr><td><b>Speed</b></td><td>1.05x</td></tr>
+</table>
 
 ## Components
 
@@ -55,56 +40,77 @@ Every spaceship is made of upgradeable components. Each component can be improve
 ### Hull
 The frame of the ship. Determines **crew capacity**, **base storage**, **fuel capacity**, **durability**, and **base speed**. Larger hulls carry more but move slower.
 
-| Style | Variants | Crew | Storage | Fuel | Durability | Speed |
-|-------|----------|------|---------|------|------------|-------|
-| Shuttle | Small → Standard → Large | 7 / 8 / 9 | 2,100 / 3,000 / 5,000 | 110 / 200 / 380 | 16 / 18 / 19 | 1.25 / 1.0 / 0.92 |
-| Pincher | Standard → Large | 8 / 9 | 2,000 / 3,800 | 300 / 500 | 18 / 20 | 1.15 / 0.95 |
-| Jester | Standard | 8 | 1,800 | 400 | 16 | 1.05 |
+<table>
+  <tr><th>Style</th><th>Variant</th><th>Crew</th><th>Storage</th><th>Fuel</th><th>Durability</th><th>Speed</th></tr>
+  <tr><td rowspan="3">Shuttle</td><td>Small</td><td>7</td><td>2,100</td><td>110</td><td>16</td><td>1.25</td></tr>
+  <tr><td>Standard</td><td>8</td><td>3,000</td><td>200</td><td>18</td><td>1.0</td></tr>
+  <tr><td>Large</td><td>9</td><td>5,000</td><td>380</td><td>19</td><td>0.92</td></tr>
+  <tr><td rowspan="2">Pincher</td><td>Standard</td><td>8</td><td>2,000</td><td>300</td><td>18</td><td>1.15</td></tr>
+  <tr><td>Large</td><td>9</td><td>3,800</td><td>500</td><td>20</td><td>0.95</td></tr>
+  <tr><td>Jester</td><td>Standard</td><td>8</td><td>1,800</td><td>400</td><td>16</td><td>1.05</td></tr>
+</table>
 
 ### Engine
 Provides **thrust** for movement. Better engines are faster but consume more fuel.
 
-| Style | Variants | Speed | Fuel consumption |
-|-------|----------|-------|-----------------|
-| Shuttle | Single → Double → Triple | 1.2 / 1.8 / 2.4 | 1.0 / 1.5 / 2.0 |
-| Pincher | Single → Double → Triple | 1.1 / 1.75 / 2.5 | 1.0 / 1.5 / 2.0 |
-| Jester | Double → Quadruple | 1.6 / 2.65 | 1.35 / 2.1 |
+<table>
+  <tr><th>Style</th><th>Variant</th><th>Speed</th><th>Fuel consumption</th></tr>
+  <tr><td rowspan="3">Shuttle</td><td>Single</td><td>1.2</td><td>1.0</td></tr>
+  <tr><td>Double</td><td>1.8</td><td>1.5</td></tr>
+  <tr><td>Triple</td><td>2.4</td><td>2.0</td></tr>
+  <tr><td rowspan="3">Pincher</td><td>Single</td><td>1.1</td><td>1.0</td></tr>
+  <tr><td>Double</td><td>1.75</td><td>1.5</td></tr>
+  <tr><td>Triple</td><td>2.5</td><td>2.0</td></tr>
+  <tr><td rowspan="2">Jester</td><td>Double</td><td>1.6</td><td>1.35</td></tr>
+  <tr><td>Quadruple</td><td>2.65</td><td>2.1</td></tr>
+</table>
 
 ### Charge Unit
 Powers weapons and shields. A larger charge unit means more shots and longer shield uptime before needing to recharge.
 
-| Variant | Max charge |
-|---------|-----------|
-| Small | 80 |
-| Medium | 100 |
-| Large | 120 |
+<table>
+  <tr><th>Variant</th><th>Max charge</th></tr>
+  <tr><td>Small</td><td>80</td></tr>
+  <tr><td>Medium</td><td>100</td></tr>
+  <tr><td>Large</td><td>120</td></tr>
+</table>
 
 ### Shield Generator
 Absorbs damage during [space adventures](Space-adventures). Drains charge while active.
 
-| Variant | Damage reduction | Shield durability |
-|---------|-----------------|-------------------|
-| None | 0% | - |
-| Small | 30% | 8 |
-| Medium | 60% | 14 |
+<table>
+  <tr><th>Variant</th><th>Damage reduction</th><th>Shield durability</th></tr>
+  <tr><td>None</td><td>0%</td><td>-</td></tr>
+  <tr><td>Small</td><td>30%</td><td>8</td></tr>
+  <tr><td>Medium</td><td>60%</td><td>14</td></tr>
+</table>
 
 ### Shooter System
 Fires projectiles during space adventures. More shooting points means more simultaneous projectiles.
 
-| Style | Variants | Damage | Fire rate | Shooting points |
-|-------|----------|--------|-----------|----------------|
-| Shuttle | Single → Triple | 1.5 / 1.8 | 6.0 / 4.0 | 1 / 3 |
-| Pincher | Double → Quadruple | 2.0 / 2.5 | 6.0 / 6.0 | 2 / 4 |
-| Jester | Double → Quadruple | 2.25 / 3.0 | 9.0 / 9.0 | 2 / 4 |
+<table>
+  <tr><th>Style</th><th>Variant</th><th>Damage</th><th>Fire rate</th><th>Shooting points</th></tr>
+  <tr><td rowspan="2">Shuttle</td><td>Single</td><td>1.5</td><td>6.0</td><td>1</td></tr>
+  <tr><td>Triple</td><td>1.8</td><td>4.0</td><td>3</td></tr>
+  <tr><td rowspan="2">Pincher</td><td>Double</td><td>2.0</td><td>6.0</td><td>2</td></tr>
+  <tr><td>Quadruple</td><td>2.5</td><td>6.0</td><td>4</td></tr>
+  <tr><td rowspan="2">Jester</td><td>Double</td><td>2.25</td><td>9.0</td><td>2</td></tr>
+  <tr><td>Quadruple</td><td>3.0</td><td>9.0</td><td>4</td></tr>
+</table>
 
 ### Storage Module
 Adds extra cargo and fuel capacity. More cargo slows you down and increases fuel burn.
 
-| Style | Variants | Extra storage | Extra fuel |
-|-------|----------|--------------|-----------|
-| Shuttle | None → Single → Double | 0 / 2,000 / 4,000 | 0 / 30 / 60 |
-| Pincher | None → Single | 0 / 3,000 | 0 / 20 |
-| Jester | None → Single | 0 / 1,600 | 0 / 0 |
+<table>
+  <tr><th>Style</th><th>Variant</th><th>Extra storage</th><th>Extra fuel</th></tr>
+  <tr><td rowspan="3">Shuttle</td><td>None</td><td>0</td><td>0</td></tr>
+  <tr><td>Single</td><td>2,000</td><td>30</td></tr>
+  <tr><td>Double</td><td>4,000</td><td>60</td></tr>
+  <tr><td rowspan="2">Pincher</td><td>None</td><td>0</td><td>0</td></tr>
+  <tr><td>Single</td><td>3,000</td><td>20</td></tr>
+  <tr><td rowspan="2">Jester</td><td>None</td><td>0</td><td>0</td></tr>
+  <tr><td>Single</td><td>1,600</td><td>0</td></tr>
+</table>
 
 ## Tips
 
