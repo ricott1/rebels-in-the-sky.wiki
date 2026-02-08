@@ -1,7 +1,7 @@
 There are 3 available spaceships at the start:
 
 <table>
-  <tr><th colspan="2">Bresci (Shuttle)</th><td rowspan="9" valign="top"><img src="images/bresci.png" alt="Bresci"><br><br>A nimble and lightweight shuttle. The Bresci starts bare-bones with no shield, no weapons, and no extra storage, but its small hull makes it the fastest starting ship. A good choice if you want to prioritize speed and plan to upgrade components yourself over time.</td></tr>
+  <tr><th colspan="2">Bresci (Shuttle)</th><td rowspan="9" valign="top"><img src="images/bresci.png" alt="Bresci"><br><br>A nimble and lightweight shuttle. The Bresci starts bare-bones with no shield, no weapons, and no extra storage, but its small hull makes it the fastest starting ship. A good cheap choice if you want to invest more money into pirates.</td></tr>
   <tr><td><b>Hull</b></td><td>Small</td></tr>
   <tr><td><b>Engine</b></td><td>Single</td></tr>
   <tr><td><b>Crew capacity</b></td><td>7</td></tr>
@@ -86,7 +86,7 @@ Absorbs damage during [space adventures](Space-adventures). Drains charge while 
 </table>
 
 ### Shooter System
-Fires projectiles during space adventures. More shooting points means more simultaneous projectiles.
+Fires projectiles during [space adventures](Space-adventures). More shooting points means more simultaneous projectiles.
 
 <table>
   <tr><th>Style</th><th>Variant</th><th>Damage</th><th>Fire rate</th><th>Shooting points</th><th>Upgrade cost</th></tr>
