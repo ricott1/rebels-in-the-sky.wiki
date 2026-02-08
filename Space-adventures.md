@@ -1,8 +1,11 @@
-Space adventures can be started from your team panel, in the 'info' subpanel.
+Space adventures are an easy way to bootstrap your crew. You can collect resources which can be later sold in the market, and by surviving only a couple minutes, your crew may discover asteroids to settle in. 
 
-![image](https://github.com/user-attachments/assets/633ee8d7-0cea-46bd-923b-3e88ba8a8931)
+Space adventures can be started from your team panel, in the Info subpanel.
 
-Space adventures are an easy way to bootstrap your crew. You can collect resources which can be later sold in the market, and by surviving only a couple minutes, your crew may discover asteroids to settle in.
+
+<table border="4"><tr><td bgcolor="#374B55">
+<b><it>Attention!</it></b> Space adventures are exhausting: each one drains 25% of your pirates' energy. Make sure your crew is rested before launching.
+</td></tr></table>
 
 ## Controls
 

@@ -52,4 +52,4 @@ You can set a training focus for your crew from the team panel. Training focuses
 - **Technical**: Passing, Handling, Post Moves, Rebounds
 - **Mental**: Vision, Aggression, Intuition, Charisma
 
-Training speed is affected by the Doctor's Training bonus.
+Training speed is affected by the [Doctor's Training bonus](Crew-roles#doctor).

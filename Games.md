@@ -6,7 +6,6 @@ Games are auto-simulated basketball matches — 4 quarters of 10 minutes each wi
 - Accept incoming challenges manually or enable auto-accept from your Own Team panel
 - You need at least 5 pirates to play
 - Games can be played against local AI teams and network (P2P) teams
-- Your crew's average tiredness must be below a threshold to accept challenges
 
 ## Positions
 
