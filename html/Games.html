@@ -105,7 +105,7 @@
 <p>Each tactic changes the probability of different plays being called and gives bonuses/penalties to different action types.</p>
 <p>Set your tactic from the team panel with the <code>t</code> hotkey.</p>
 <h2 id="team-settings">Team Settings</h2>
-<p>Besides the tactic, the team panel lets you tune two more settings that shape how your crew behaves during games. Like the tactic, they&#39;re set beforehand and can only be changed while you&#39;re not mid-game.</p>
+<p>Besides the tactic, the team panel lets you tune three more settings that shape how your crew behaves during games. Like the tactic, they&#39;re set beforehand and can only be changed while you&#39;re not mid-game.</p>
 <h3 id="substitution-tendency-s">Substitution tendency (<code>s</code>)</h3>
 <p>Controls how readily tired starters are swapped out for rested bench players.</p>
 <table>
@@ -152,6 +152,29 @@
 </tr>
 </tbody></table>
 <p>Low fluidity leans hard on each pirate&#39;s fittest positions to get the most out of them right now. High fluidity is more willing to field pirates out of position: that performs worse immediately, but it lets them build fitness in new spots over time.</p>
+<h3 id="in-game-drinking-r">In-game drinking (<code>r</code>)</h3>
+<p>Decides how much rum your crew brings to a game and how freely benched pirates drink it during the match.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>None</td>
+<td>Bring no rum; pirates never drink on the bench</td>
+</tr>
+<tr>
+<td>Normal</td>
+<td>Bring 1 liter of rum per pirate, for the occasional bench swig</td>
+</tr>
+<tr>
+<td>High</td>
+<td>Bring 2 liters of rum per pirate; the bench drinks often</td>
+</tr>
+</tbody></table>
+<p>The rum is set aside from your stock when the game starts, and whatever isn&#39;t drunk is returned afterwards, so you only lose the bottles actually downed. When a pirate is substituted out, they may take a swig on the bench: low-morale pirates drink most readily, and each drink follows the usual rules - a morale boost, but a chance of getting <strong>wasted</strong> (tiredness maxed, knocking them out of the game). A pirate drinks at most once per game on Normal and twice on High. More rum flowing also means more <a href="Pirates-and-traits.html#drinking-and-drunkenness">drunkenness</a> on the floor, which raises the brawl chance.</p>
 <h2 id="how-plays-work">How Plays Work</h2>
 <ul>
 <li><strong>Isolation</strong>: Ball handler vs perimeter defender. Uses Ball Handling, Quickness, Aggression vs Perimeter Defense, Quickness, Steal. If the defender snuffs out the drive, a ball handler with enough Vision and Passing can kick the ball out to an open teammate rather than force a bad shot or cough up the ball.</li>

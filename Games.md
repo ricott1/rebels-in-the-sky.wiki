@@ -38,7 +38,7 @@ Set your tactic from the team panel with the `t` hotkey.
 
 ## Team Settings
 
-Besides the tactic, the team panel lets you tune two more settings that shape how your crew behaves during games. Like the tactic, they're set beforehand and can only be changed while you're not mid-game.
+Besides the tactic, the team panel lets you tune three more settings that shape how your crew behaves during games. Like the tactic, they're set beforehand and can only be changed while you're not mid-game.
 
 ### Substitution tendency (`s`)
 
@@ -63,6 +63,18 @@ Controls how strictly the game keeps pirates in the positions they're most fit f
 | High | Allow players to play in more positions |
 
 Low fluidity leans hard on each pirate's fittest positions to get the most out of them right now. High fluidity is more willing to field pirates out of position: that performs worse immediately, but it lets them build fitness in new spots over time.
+
+### In-game drinking (`r`)
+
+Decides how much rum your crew brings to a game and how freely benched pirates drink it during the match.
+
+| Setting | Effect |
+|---|---|
+| None | Bring no rum; pirates never drink on the bench |
+| Normal | Bring 1 liter of rum per pirate, for the occasional bench swig |
+| High | Bring 2 liters of rum per pirate; the bench drinks often |
+
+The rum is set aside from your stock when the game starts, and whatever isn't drunk is returned afterwards, so you only lose the bottles actually downed. When a pirate is substituted out, they may take a swig on the bench: low-morale pirates drink most readily, and each drink follows the usual rules - a morale boost, but a chance of getting **wasted** (tiredness maxed, knocking them out of the game). A pirate drinks at most once per game on Normal and twice on High. More rum flowing also means more [drunkenness](Pirates-and-traits#drinking-and-drunkenness) on the floor, which raises the brawl chance.
 
 ## How Plays Work
 

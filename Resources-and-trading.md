@@ -36,4 +36,4 @@ Besides trading, there are several ways to gather resources:
 - **Gold**: High-tier spaceship upgrades (hull, engine), asteroid upgrades
 - **Scraps**: Most spaceship and asteroid upgrades, building teleportation pads and space coves
 - **Fuel**: Traveling between planets. Running out of fuel means you're not going anywhere
-- **Rum**: Teleportation (1 Rum per crew member), [drinking to boost morale](Pirates-and-traits#drinking-and-drunkenness), some upgrades. Essential for Spugna pirates
+- **Rum**: Teleportation (1 Rum per crew member), [drinking to boost morale](Pirates-and-traits#drinking-and-drunkenness) (including [during games](Games#in-game-drinking-r)), some upgrades. Essential for Spugna pirates

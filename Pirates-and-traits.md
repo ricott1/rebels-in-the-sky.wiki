@@ -65,4 +65,6 @@ The drunker a pirate is, the higher the chance the next drink leaves them **wast
 
 Drunkenness matters in games too: drunk pirates on the court raise the chance of a [brawl](Games#brawls) breaking out, so a tipsy lineup is a rowdy one.
 
+Pirates also drink on their own during games. Your team's [in-game drinking](Games#in-game-drinking-r) setting controls how much rum the crew brings to a match and how readily benched pirates take a swig, with low-morale pirates drinking the most. The same wasted risk applies, so a pirate can drink themselves out of the rest of the game.
+
 The [Spugna](#spugna) trait is the exception. Spugnas get drunk ten times more slowly, their morale jumps straight to maximum whenever they drink, and a Spugna **Pilot** who gets wasted while travelling or exploring can open a portal to a random planet.
