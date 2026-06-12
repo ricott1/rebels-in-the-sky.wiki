@@ -10,7 +10,7 @@ The galaxy is home to seven populations. Each has a different lifespan, which af
 | Yardalaim | ![Yardalaim](images/yardalaim.png) | 35-120 | Strength, Brawl |
 | Polpett | ![Polpett](images/polpett.png) | 14-41 | Aggression, Steal |
 | Juppa | ![Juppa](images/juppa.png) | 50-110 | Long Range |
-| Galdari | ![Galdari](images/galdari.png) | 80-270 | Vision, Charisma, Steal |
+| Galdari | ![Galdari](images/galdari.png) | 80-220 | Vision, Charisma, Steal |
 | Pupparoll | ![Pupparoll](images/pupparoll.png) | 6-45 | Vertical, Rebounds, Brawl |
 | Octopulp | ![Octopulp](images/octopulp.png) | 3-18 | Close Range, Steal, Brawl |
 
@@ -30,6 +30,9 @@ Never gets fully exhausted. A Relentless pirate's tiredness caps out at 80% inst
 A crowd favorite. Showpirates attract bigger audiences to games based on their personal reputation, and they're more likely to dunk. They boost the team's Reputation bonus by 25%, making them a natural fit for Captain.
 
 ### Spugna
+
+<img src="images/portal.gif" alt="Portal" width="56" />
+
 A legendary drinker. When a Spugna drinks Rum, their morale instantly goes to maximum. It is said that a drunk Spugna pilot could bring you somewhere unexpected... They can keep drinking even at max morale.
 
 ### Crumiro
@@ -53,3 +56,13 @@ You can set a training focus for your crew from the team panel. Training focuses
 - **Mental**: Vision, Aggression, Intuition, Charisma
 
 Training speed is affected by the [Doctor's Training bonus](Crew-roles#doctor).
+
+## Drinking and drunkenness
+
+Pirates can drink rum to keep their spirits up. From a pirate's panel, the **Drink** action (`D`) downs one liter of [Rum](Resources-and-trading) for a big morale boost, but it also raises that pirate's **drunkenness**.
+
+The drunker a pirate is, the higher the chance the next drink leaves them **wasted**: their tiredness shoots straight to maximum (knocking them out for a while) and their drunkenness resets to zero. High Stamina pirates hold their liquor better and get wasted less often. Drunkenness otherwise wears off slowly over time.
+
+Drunkenness matters in games too: drunk pirates on the court raise the chance of a [brawl](Games#brawls) breaking out, so a tipsy lineup is a rowdy one.
+
+The [Spugna](#spugna) trait is the exception. Spugnas get drunk ten times more slowly, their morale jumps straight to maximum whenever they drink, and a Spugna **Pilot** who gets wasted while travelling or exploring can open a portal to a random planet.

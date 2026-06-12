@@ -1,4 +1,6 @@
-Games are auto-simulated basketball matches — 4 quarters of 10 minutes each with 2-minute breaks between quarters. You set the lineup and tactic beforehand, then watch the action unfold through play-by-play commentary.
+<img src="images/spinning_ball.gif" alt="Basketball" width="72" />
+
+Games are auto-simulated basketball matches: 4 quarters of 10 minutes each with 2-minute breaks between quarters. You set the lineup and tactic beforehand, then watch the action unfold through play-by-play commentary.
 
 ## Starting a Game
 
@@ -19,6 +21,8 @@ Games are auto-simulated basketball matches — 4 quarters of 10 minutes each wi
 
 Assign pirates to positions that match their strengths using the team panel or auto-assign.
 
+On top of raw skills, each pirate has a **position fitness** for every spot on the court. Their effective rating in a position is their skill there scaled by how fit they are for it, so a pirate played out of position underperforms until they settle in. Fitness rises the more a pirate plays a position and slowly fades for positions they don't use. The [game position fluidity](#game-position-fluidity-g) setting decides how strictly the game respects it.
+
 ## Tactics
 
 | Tactic | Style | Brawl Rate | Tiredness | Best For |
@@ -30,9 +34,39 @@ Assign pirates to positions that match their strengths using the team panel or a
 
 Each tactic changes the probability of different plays being called and gives bonuses/penalties to different action types.
 
+Set your tactic from the team panel with the `t` hotkey.
+
+## Team Settings
+
+Besides the tactic, the team panel lets you tune two more settings that shape how your crew behaves during games. Like the tactic, they're set beforehand and can only be changed while you're not mid-game.
+
+### Substitution tendency (`s`)
+
+Controls how readily tired starters are swapped out for rested bench players.
+
+| Setting | Effect |
+|---|---|
+| Low | Substitute players less frequently during games |
+| Normal | Default substitution frequency |
+| High | Substitute players more often during games |
+
+A higher tendency keeps fresh legs on the court at the cost of giving your starters fewer minutes; a lower tendency rides your best five harder. See **Tiredness and Substitutions** below for how fatigue works.
+
+### Game position fluidity (`g`)
+
+Controls how strictly the game keeps pirates in the positions they're most fit for, both when setting the lineup and when substituting.
+
+| Setting | Effect |
+|---|---|
+| Low | Keep players in their best (fittest) positions as much as possible |
+| Normal | Default behavior |
+| High | Allow players to play in more positions |
+
+Low fluidity leans hard on each pirate's fittest positions to get the most out of them right now. High fluidity is more willing to field pirates out of position: that performs worse immediately, but it lets them build fitness in new spots over time.
+
 ## How Plays Work
 
-- **Isolation**: Ball handler vs perimeter defender. Uses Ball Handling, Quickness, Aggression vs Perimeter Defense, Quickness, Steal.
+- **Isolation**: Ball handler vs perimeter defender. Uses Ball Handling, Quickness, Aggression vs Perimeter Defense, Quickness, Steal. If the defender snuffs out the drive, a ball handler with enough Vision and Passing can kick the ball out to an open teammate rather than force a bad shot or cough up the ball.
 - **Pick and Roll**: Playmaker + screener combo. Uses Ball Handling, Passing vs Perimeter Defense.
 - **Off the Screen**: Off-ball movement into a shooting opportunity.
 - **Post**: Big man backs down defender. Uses Post Moves, Strength vs Interior Defense, Strength, Steal.
@@ -56,13 +90,19 @@ After a missed shot, a rebound battle happens. Uses Vertical, height, and Reboun
 
 Physical confrontations that can break out during play (~4.5% base chance per action, modified by tactic). Uses Brawl, Strength, Aggression. Winner gains morale, loser loses morale and takes tiredness damage. Killer trait pirates add their reputation to brawl rolls and are twice as likely to be selected for brawls.
 
+Drunk pirates on the court also raise the brawl chance: the drunker your lineup, the more likely a fight breaks out (see [Drinking and drunkenness](Pirates-and-traits#drinking-and-drunkenness)).
+
+## Settling a Draw
+
+If regulation ends with the score level, there's no coin flip to break the tie - the crews settle it the pirate way. A **Total Brawl** erupts: one last all-out fight between the two teams, and whoever comes out holding the ball when the dust clears takes the win. A crew built on strong, aggressive, high-Brawl pirates (especially [Killers](Pirates-and-traits#killer)) has a real edge when a game comes down to fists.
+
 ## Tiredness and Substitutions
 
 - Players accumulate tiredness during play. Stamina reduces how quickly tiredness builds.
 - Performance starts declining once tiredness exceeds 50% (skill rolls get worse).
 - At max tiredness a player is knocked out and can't play.
 - Bench players (up to 2 extra beyond the starting 5) rest and recover tiredness.
-- Substitutions happen automatically when a starter gets too tired and a rested bench player is available.
+- Substitutions happen automatically when a starter gets too tired and a rested bench player is available. Your **substitution tendency** setting (see Team Settings above) nudges how eagerly this happens.
 - Relentless trait caps tiredness at 80%, preventing knockouts.
 - Tactic choice affects tiredness rate: Balanced is gentlest, Arrembaggio is most draining.
 
@@ -71,6 +111,7 @@ Physical confrontations that can break out during play (~4.5% base chance per ac
 - Higher morale = higher floor on performance rolls (players with good morale won't have bad rolls).
 - Morale changes during games from brawl outcomes, scoring runs, etc.
 - High Charisma reduces morale penalties by up to 50%.
+- **Team momentum**: scoring without reply builds momentum that adds a morale bonus to your shots. The longer the unanswered run, the bigger the boost, and a high-Reputation Captain amplifies it. Conceding a basket resets the run.
 
 ## Special Traits in Games
 
@@ -83,9 +124,9 @@ See [Pirates and traits](Pirates-and-traits) for full details.
 
 ## Tips
 
-- More than 5 pirates means bench players who can sub in — this matters in long or tiring games
+- More than 5 pirates means bench players who can sub in - this matters in long or tiring games
 - Match your tactic to your roster: Shooters if you have Long Range specialists, Big Pirates if your crew is strong and tall
-- Balanced is the safest default — it's the gentlest on stamina
+- Balanced is the safest default - it's the gentlest on stamina
 - Arrembaggio can win games through brawling but will exhaust your crew fast
-- Keep morale high before games (Rum helps) — morale sets the floor on player performance
+- Keep morale high before games (Rum helps) - morale sets the floor on player performance
 - Assign [crew roles](Crew-roles) before games: Doctor's Recovery bonus affects tiredness recovery rate

@@ -22,6 +22,8 @@ A few things to keep in mind:
 
 ## Collecting Resources
 
+<img src="images/treasure.gif" alt="Treasure" width="48" />
+
 Besides trading, there are several ways to gather resources:
 
 - **Space adventures**: Destroy asteroids and enemies to collect fragments of Scraps, Gold, Fuel, and Rum. The longer you survive, the better the loot;
@@ -34,4 +36,4 @@ Besides trading, there are several ways to gather resources:
 - **Gold**: High-tier spaceship upgrades (hull, engine), asteroid upgrades
 - **Scraps**: Most spaceship and asteroid upgrades, building teleportation pads and space coves
 - **Fuel**: Traveling between planets. Running out of fuel means you're not going anywhere
-- **Rum**: Teleportation (1 Rum per crew member), boosting pirate morale, some upgrades. Essential for Spugna pirates
+- **Rum**: Teleportation (1 Rum per crew member), [drinking to boost morale](Pirates-and-traits#drinking-and-drunkenness), some upgrades. Essential for Spugna pirates

@@ -6,6 +6,8 @@ Type a name for your team and then for your spaceship. Names must be between 3 a
 
 ## 2. Choose a Home Planet
 
+<img src="images/planet.gif" alt="Planet" width="80" />
+
 Pick the planet where your crew will start. The four available starting planets are **Earth**, **Moon**, **Mizu**, and **Frittura**. Different planets host different populations, which determines the pool of pirates available for your initial roster.
 
 <table border="4"><tr><td bgcolor="#374B55">
@@ -34,7 +36,7 @@ Choose one of three starting spaceships:
 | Single engine | Single engine | Double engine |
 | Cheapest option, minimal features | Mid-range, standard hull | Better engines, more mobility |
 
-All ships start with a full fuel tank, no storage unit, no shield, and no shooter. You'll upgrade these later — see [Spaceships](Spaceships) for details.
+All ships start with a full fuel tank, no storage unit, no shield, and no shooter. You'll upgrade these later - see [Spaceships](Spaceships) for details.
 
 <table border="4"><tr><td bgcolor="#374B55">
 <b><it>Attention!</it></b> Choose carefully! You will not be able to change spaceship style afterwards.
@@ -44,7 +46,7 @@ All ships start with a full fuel tank, no storage unit, no shield, and no shoote
 
 You begin with a budget of **120,000 satoshi** to hire exactly **5 pirates** from the population on your home planet. Pirates are sorted by hire cost (highest first).
 
-Your remaining balance is shown on screen and updates as you select pirates. It turns red if you overspend — you can't proceed with a negative balance. Whatever satoshi you don't spend is lost, so **spend all of it**. After creation your balance resets to 0 regardless.
+Your remaining balance is shown on screen and updates as you select pirates. It turns red if you overspend - you can't proceed with a negative balance. Whatever satoshi you don't spend is lost, so **spend all of it**. After creation your balance resets to 0 regardless.
 
 Don't overthink this and grab pirates that cover a spread of skills. You can always hire more later.
 

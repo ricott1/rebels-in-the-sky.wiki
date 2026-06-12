@@ -22,9 +22,7 @@ Space adventures can be started from your team panel, in the Info subpanel.
 
 You fly your spaceship through an asteroid field, destroying asteroids to collect resource fragments. A collector magnet around your ship automatically pulls nearby fragments into your cargo hold.
 
-The adventure starts easy with a handful of asteroids, but difficulty increases every second. 
-After **90 seconds**, a large asteroid can spawn. You can land on it and claim it for your crew by getting the spaceship in touch with it.
-After about **2 minutes**, an enemy spaceship will appear and start hunting you. 
+The adventure starts easy with a handful of asteroids, but difficulty increases every second. After **90 seconds**, a large asteroid can spawn. You can land on it and claim it for your crew by getting the spaceship in touch with it. After about **2 minutes**, an enemy spaceship will appear and start hunting you.
 
 If your ship's durability reaches 0, the hull is breached and **all resources in your cargo are lost**. You can press `x` at any time to return to base safely with whatever you've collected.
 

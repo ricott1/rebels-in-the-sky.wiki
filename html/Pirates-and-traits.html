@@ -18,10 +18,11 @@
   <a href="Resources-and-trading.html">Resources and trading</a>
   <a href="Space-adventures.html">Space adventures</a>
   <a href="Spaceships.html">Spaceships</a>
+  <a href="Tournaments.html">Tournaments</a>
 </nav>
 <main>
 <p>Pirates are the core of your crew. They come from different populations across the galaxy, each with unique lifespans. Some pirates are born with special traits that give them powerful abilities.</p>
-<h2>Populations</h2>
+<h2 id="populations">Populations</h2>
 <p>The galaxy is home to seven populations. Each has a different lifespan, which affects how long a pirate stays in their prime and how much you can get out of them before they retire.</p>
 <table>
 <thead>
@@ -59,7 +60,7 @@
 <tr>
 <td>Galdari</td>
 <td><img src="images/galdari.webp" alt="Galdari"></td>
-<td>80-270</td>
+<td>80-220</td>
 <td>Vision, Charisma, Steal</td>
 </tr>
 <tr>
@@ -76,19 +77,21 @@
 </tr>
 </tbody></table>
 <p>A pirate&#39;s age affects their hiring cost: younger pirates (relative to their population&#39;s lifespan) are more expensive because you&#39;ll get more years out of them. Pirates hit peak performance at about 70% of their lifespan.</p>
-<h2>Special Traits</h2>
+<h2 id="special-traits">Special Traits</h2>
 <p>Some pirates are born with a special trait. These are rare, make the pirate more valuable, and synergize with specific <a href="Crew-roles.html">crew roles</a>.</p>
-<h3>Killer</h3>
+<h3 id="killer">Killer</h3>
 <p>A natural brawler. Killers are better at fighting during games based on their reputation. They also boost the team&#39;s Weapons bonus by 25%, making them a great pick for Engineer.</p>
-<h3>Relentless</h3>
+<h3 id="relentless">Relentless</h3>
 <p>Never gets fully exhausted. A Relentless pirate&#39;s tiredness caps out at 80% instead of 100%, meaning they can keep going when others need rest. They boost the team&#39;s Tiredness Recovery bonus by 25%, synergizing well with the Doctor role.</p>
-<h3>Showpirate</h3>
+<h3 id="showpirate">Showpirate</h3>
 <p>A crowd favorite. Showpirates attract bigger audiences to games based on their personal reputation, and they&#39;re more likely to dunk. They boost the team&#39;s Reputation bonus by 25%, making them a natural fit for Captain.</p>
-<h3>Spugna</h3>
+<h3 id="spugna">Spugna</h3>
+<img src="images/portal.gif" alt="Portal" width="56" />
+
 <p>A legendary drinker. When a Spugna drinks Rum, their morale instantly goes to maximum. It is said that a drunk Spugna pilot could bring you somewhere unexpected... They can keep drinking even at max morale.</p>
-<h3>Crumiro</h3>
+<h3 id="crumiro">Crumiro</h3>
 <p>The legendary trait of the Emperor&#39;s crew. Crumiros have a floor on their morale (it won&#39;t drop below 15%) and their tiredness caps at 85%. However, they cannot be trained and their reputation is fixed at 0. You won&#39;t find these in the wild.</p>
-<h2>Hiring Pirates</h2>
+<h2 id="hiring-pirates">Hiring Pirates</h2>
 <p>Free pirates can be found on planets and hired from the Pirates panel. The hiring cost depends on:</p>
 <ul>
 <li>The pirate&#39;s average skill level</li>
@@ -96,7 +99,7 @@
 <li>Their reputation compared to your team&#39;s reputation</li>
 <li>Whether they have a special trait (traits increase the cost)</li>
 </ul>
-<h2>Training</h2>
+<h2 id="training">Training</h2>
 <p>You can set a training focus for your crew from the team panel. Training focuses improve specific skill groups:</p>
 <ul>
 <li><strong>Athletics</strong>: Quickness, Vertical, Strength, Stamina</li>
@@ -105,7 +108,12 @@
 <li><strong>Technical</strong>: Passing, Handling, Post Moves, Rebounds</li>
 <li><strong>Mental</strong>: Vision, Aggression, Intuition, Charisma</li>
 </ul>
-<p>Training speed is affected by the Doctor&#39;s Training bonus.</p>
+<p>Training speed is affected by the <a href="Crew-roles.html#doctor">Doctor&#39;s Training bonus</a>.</p>
+<h2 id="drinking-and-drunkenness">Drinking and drunkenness</h2>
+<p>Pirates can drink rum to keep their spirits up. From a pirate&#39;s panel, the <strong>Drink</strong> action (<code>D</code>) downs one liter of <a href="Resources-and-trading.html">Rum</a> for a big morale boost, but it also raises that pirate&#39;s <strong>drunkenness</strong>.</p>
+<p>The drunker a pirate is, the higher the chance the next drink leaves them <strong>wasted</strong>: their tiredness shoots straight to maximum (knocking them out for a while) and their drunkenness resets to zero. High Stamina pirates hold their liquor better and get wasted less often. Drunkenness otherwise wears off slowly over time.</p>
+<p>Drunkenness matters in games too: drunk pirates on the court raise the chance of a <a href="Games.html#brawls">brawl</a> breaking out, so a tipsy lineup is a rowdy one.</p>
+<p>The <a href="#spugna">Spugna</a> trait is the exception. Spugnas get drunk ten times more slowly, their morale jumps straight to maximum whenever they drink, and a Spugna <strong>Pilot</strong> who gets wasted while travelling or exploring can open a portal to a random planet.</p>
 </main>
 </body>
 </html>

@@ -8,7 +8,7 @@ The face of the crew. A good Captain gets you better deals at the market and att
 | Bonus | Formula |
 |-------|---------|
 | Trade Price | 50% Charisma + 25% Aggression + 25% Intuition |
-| Reputation | 75% Charisma + 15% Aggression + 10% Strength — 1.25x with **Showpirate** trait |
+| Reputation | 75% Charisma + 15% Aggression + 10% Strength - 1.25x with **Showpirate** trait |
 
 ### Pilot
 Your navigator. A skilled Pilot finds more loot during exploration and gets the ship moving faster between planets.
@@ -24,14 +24,14 @@ Keeps the crew in shape. A good Doctor means faster training and quicker recover
 | Bonus | Formula |
 |-------|---------|
 | Training | 25% Strength + 25% Vertical + 50% Intuition |
-| Tiredness Recovery | 75% Stamina + 25% Intuition — 1.25x with **Relentless** trait |
+| Tiredness Recovery | 75% Stamina + 25% Intuition - 1.25x with **Relentless** trait |
 
 ### Engineer
 The technical brain. A sharp Engineer makes your weapons hit harder in [space adventures](Space-adventures) and speeds up spaceship and asteroid upgrades.
 
 | Bonus | Formula |
 |-------|---------|
-| Weapons | 25% Ball Handling + 25% Aggression + 50% Brawl — 1.25x with **Killer** trait |
+| Weapons | 25% Ball Handling + 25% Aggression + 50% Brawl - 1.25x with **Killer** trait |
 | Upgrades | 25% Stamina + 25% Vision + 50% Intuition |
 
 ### Mozzo

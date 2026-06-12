@@ -17,6 +17,11 @@ if [ -d "$SCRIPT_DIR/images" ]; then
     name="$(basename "$img" .png)"
     cwebp "$img" -o "$OUT_DIR/images/${name}.webp" -quiet
   done
+  # Copy animated gifs as-is (webp conversion would drop the animation)
+  for img in "$SCRIPT_DIR"/images/*.gif; do
+    [ -f "$img" ] || continue
+    cp "$img" "$OUT_DIR/images/"
+  done
 fi
 
 # Collect page names for navigation (pinned pages first, rest alphabetical)
@@ -58,9 +63,12 @@ for file in "$SCRIPT_DIR"/*.md; do
   # Convert markdown to HTML fragment using marked
   body=$(marked --gfm < "$file")
 
-  # Rewrite wiki-style links: (Page-name) -> (Page-name.html)
-  # Match href="Page-name" where Page-name doesn't contain . / : (i.e. not already a URL or file)
-  body=$(echo "$body" | sed -E 's/href="([^":.\/]+)"/href="\1.html"/g')
+  # Add GitHub-style id slugs to headings so in-page (#anchor) links resolve
+  body=$(echo "$body" | perl -CSD -pe 's{<h([1-6])([^>]*)>(.*?)</h\1>}{ my($l,$attr,$txt)=($1,$2,$3); (my $s=$txt)=~s/<[^>]+>//g; $s=lc $s; $s=~s/[^a-z0-9 _-]//g; $s=~s/ /-/g; "<h$l$attr id=\"$s\">$txt</h$l>" }ge')
+
+  # Rewrite wiki-style links: (Page-name) -> (Page-name.html), keeping any #anchor intact
+  # Match href="Page-name" where Page-name doesn't contain . / : # (i.e. not already a URL or file)
+  body=$(echo "$body" | sed -E 's/href="([^":.\/#]+)(#[^"]*)?"/href="\1.html\2"/g')
   body=$(echo "$body" | sed 's/href="Home\.html"/href="index.html"/g')
   # Rewrite image extensions to webp
   body=$(echo "$body" | sed 's/\.png/\.webp/g')

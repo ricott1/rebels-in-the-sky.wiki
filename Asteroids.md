@@ -1,3 +1,5 @@
+<img src="images/asteroid.png" alt="Asteroid" width="80" />
+
 Asteroids are small celestial bodies that orbit planets. Your crew can discover, claim, and build on them. They're key to unlocking fast travel and late-game features.
 
 ## Finding Asteroids
@@ -36,11 +38,22 @@ Note: traveling back to your home planet is always free and doesn't require a pa
 | **Cost** | 180,000 Satoshi, 220 Scraps, 100 Gold |
 | **Build time** | 3 days |
 
-The space cove is a unique structure — you can only build **one** across all your asteroids. It opens up your asteroid to network visitors, allowing other players to travel to it and enabling multiplayer features like hosting tournaments.
+The space cove is a unique structure: you can only build **one** across all your asteroids. It opens up your asteroid to network visitors, allowing other players to travel to it and enabling multiplayer features like hosting [tournaments](Tournaments).
+
+Your space cove has its own panel with two views:
+
+- **Space cove**: manage your own cove. This view is only available once you've built one.
+- **All coves**: browse the space coves owned by other crews across the network, with your own team highlighted, and travel out to visit them.
+
+## Network asteroids
+
+When you're connected to the P2P network, asteroids settled by other players now show up in your **Galaxy** view as satellites of their planets, marked as network locations alongside their crews.
+
+Seeing an asteroid doesn't automatically mean you can land on it: a crew has to build a **Space Cove** there to open it up to visitors. Use the **All coves** view of the space cove panel to find those open coves and travel out to them - that's how you reach other players to play games and join tournaments.
 
 ## Tips
 
 - Explore different planets to spread your asteroids across the galaxy. Combined with teleportation pads, this gives you fast access to different markets and populations;
 - Prioritize building a teleportation pad on your first asteroid. The time and fuel savings pay off immediately;
 - Assign your best Engineer before starting a build to cut down the construction time;
-- Save up resources before committing to a Space Cove — it's expensive but unlocks the endgame.
+- Save up resources before committing to a Space Cove - it's expensive but unlocks the endgame.
