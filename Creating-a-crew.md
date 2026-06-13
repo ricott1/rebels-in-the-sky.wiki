@@ -6,9 +6,14 @@ Type a name for your team and then for your spaceship. Names must be between 3 a
 
 ## 2. Choose a Home Planet
 
-<img src="images/planet.gif" alt="Planet" width="80" />
+Pick the planet where your crew will start. Each one hosts different populations, which determines the pool of pirates available for your initial roster:
 
-Pick the planet where your crew will start. The four available starting planets are **Earth**, **Moon**, **Mizu**, and **Frittura**. Different planets host different populations, which determines the pool of pirates available for your initial roster.
+| Earth                                                 | Moon                                                | Mizu                                                | Frittura                                                    |
+| ----------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- | ----------------------------------------------------------- |
+| <img src="images/earth.gif" alt="Earth" width="64" /> | <img src="images/moon.gif" alt="Moon" width="64" /> | <img src="images/mizu.gif" alt="Mizu" width="64" /> | <img src="images/frittura.gif" alt="Frittura" width="64" /> |
+| Human                                                 | Human<br>Yardalaim<br>Pupparoll                         | Octopulp                                            | Galdari                                                     |
+
+See [Pirates and traits](Pirates-and-traits#populations) for what each population is good at.
 
 <table border="4"><tr><td bgcolor="#374B55">
 <b><it>Attention!</it></b> You can always teleport back to your home planet instantly and for free, so consider this a permanent base.
@@ -18,8 +23,8 @@ Pick the planet where your crew will start. The four available starting planets 
 
 Choose from 5 jersey styles and customize your team colors:
 
-| Classic | Stripe | Fancy | Gilet | Horizontal |
-|---|---|---|---|---|
+| Classic                               | Stripe                              | Fancy                             | Gilet                             | Horizontal                                  |
+| ------------------------------------- | ----------------------------------- | --------------------------------- | --------------------------------- | ------------------------------------------- |
 | ![Classic](images/jersey_classic.png) | ![Stripe](images/jersey_stripe.png) | ![Fancy](images/jersey_fancy.png) | ![Gilet](images/jersey_gilet.png) | ![Horizontal](images/jersey_horizontal.png) |
 
 Use **r**/**g**/**b** to cycle forward through color presets for each channel (Red, Green, Blue) and **R**/**G**/**B** to cycle backward. There are 35 color presets per channel, so you have plenty of combinations to work with.
@@ -30,11 +35,11 @@ A sixth style (Pirate) can be unlocked later in the game.
 
 Choose one of three starting spaceships:
 
-| Bresci (Shuttle) | Orwell (Pincher) | Ibarruri (Jester) |
-|---|---|---|
-| ![Bresci](images/bresci.png) | ![Orwell](images/orwell.png) | ![Ibarruri](images/ibarruri.png) |
-| Single engine | Single engine | Double engine |
-| Cheapest option, minimal features | Mid-range, standard hull | Better engines, more mobility |
+| Bresci (Shuttle)                  | Orwell (Pincher)             | Ibarruri (Jester)                |
+| --------------------------------- | ---------------------------- | -------------------------------- |
+| ![Bresci](images/bresci.png)      | ![Orwell](images/orwell.png) | ![Ibarruri](images/ibarruri.png) |
+| Single engine                     | Single engine                | Double engine                    |
+| Cheapest option, minimal features | Mid-range, standard hull     | Better engines, more mobility    |
 
 All ships start with a full fuel tank, no storage unit, no shield, and no shooter. You'll upgrade these later - see [Spaceships](Spaceships) for details.
 
