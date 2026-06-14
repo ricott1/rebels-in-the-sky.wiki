@@ -61,7 +61,7 @@ Training speed is affected by the [Doctor's Training bonus](Crew-roles#doctor).
 
 Pirates can drink rum to keep their spirits up. From a pirate's panel, the **Drink** action (`D`) downs one liter of [Rum](Resources-and-trading) for a big morale boost, but it also raises that pirate's **drunkenness**.
 
-The drunker a pirate is, the higher the chance the next drink leaves them **wasted**: their tiredness shoots straight to maximum (knocking them out for a while) and their drunkenness resets to zero. High Stamina pirates hold their liquor better and get wasted less often. Drunkenness otherwise wears off slowly over time.
+The drunker a pirate is, the higher the chance the next drink leaves them **wasted**: their tiredness shoots straight to maximum and they pass out drunk. They recover no tiredness while drunk, so they stay knocked out until they sober up, after which their tiredness wears off as usual. High Stamina pirates hold their liquor better and get wasted less often. Drunkenness otherwise wears off slowly over time.
 
 Drunkenness matters in games too: drunk pirates on the court raise the chance of a [brawl](Games#brawls) breaking out, so a tipsy lineup is a rowdy one.
 
