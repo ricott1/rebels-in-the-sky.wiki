@@ -14,6 +14,8 @@ There are five resources in the game. You can collect them through [space advent
 
 Every planet has a market where you can buy and sell resources. Prices fluctuate based on supply and demand at each planet, so the same resource can cost different amounts on different planets.
 
+Asteroids have no market of their own. To trade out among the asteroids, build a [Space Cove](Space-Cove) with the Market building.
+
 A few things to keep in mind:
 - Your Captain's Trade Price bonus directly affects the buy and sell prices you get. A better Captain means better deals;
 - Prices update periodically with slight randomization;
@@ -36,4 +38,4 @@ Besides trading, there are several ways to gather resources:
 - **Gold**: High-tier spaceship upgrades (hull, engine), asteroid upgrades
 - **Scraps**: Most spaceship and asteroid upgrades, building teleportation pads and space coves
 - **Fuel**: Traveling between planets. Running out of fuel means you're not going anywhere
-- **Rum**: Teleportation (1 Rum per crew member), [drinking to boost morale](Pirates-and-traits#drinking-and-drunkenness) (including [during games](Games#in-game-drinking-r)), some upgrades. Essential for Spugna pirates
+- **Rum**: Teleportation (1 Rum per crew member), [drinking to boost morale](Pirates-and-traits#drinking-and-drunkenness) (including [during games](Games#in-game-drinking-r)), some upgrades, stocking a [cove Tavern](Space-Cove) to attract pirates. Essential for Spugna pirates

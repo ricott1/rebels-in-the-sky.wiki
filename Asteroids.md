@@ -2,6 +2,10 @@
 
 Asteroids are small celestial bodies that orbit planets. Your crew can discover, claim, and build on them. They're key to unlocking fast travel and late-game features.
 
+<table border="4"><tr><td bgcolor="#374B55">
+<b><it>Fast travel!</it></b> The most useful thing an asteroid unlocks is a <b>Teleportation Pad</b>. Build pads on asteroids around different planets and you can teleport across the galaxy in an instant, for just 1 Rum per crew member, skipping travel time and fuel entirely.
+</td></tr></table>
+
 ## Finding Asteroids
 
 Asteroids are discovered through **exploration**. When your team explores a planet, there's a chance of discovering a nearby asteroid. The base discovery probability is around 15%, modified by:
@@ -38,18 +42,7 @@ Note: traveling back to your home planet is always free and doesn't require a pa
 | **Cost** | 180,000 Satoshi, 220 Scraps, 100 Gold |
 | **Build time** | 3 days |
 
-The space cove is a unique structure: you can only build **one** across all your asteroids. It opens up your asteroid to network visitors, allowing other players to travel to it and enabling multiplayer features like hosting [tournaments](Tournaments).
-
-Your space cove has its own panel with two views:
-
-- **Space cove**: manage your own cove. This view is only available once you've built one.
-- **All coves**: browse the space coves owned by other crews across the network, with your own team highlighted, and travel out to visit them.
-
-## Network asteroids
-
-When you're connected to the P2P network, asteroids settled by other players now show up in your **Galaxy** view as satellites of their planets, marked as network locations alongside their crews.
-
-Seeing an asteroid doesn't automatically mean you can land on it: a crew has to build a **Space Cove** there to open it up to visitors. Use the **All coves** view of the space cove panel to find those open coves and travel out to them - that's how you reach other players to play games and join tournaments.
+The space cove is a unique structure: you can only build **one** across all your asteroids. It opens up your asteroid to network visitors and unlocks its own buildings, including a market, a tavern for recruiting pirates, and a stadium for hosting [tournaments](Tournaments). See the [Space Cove](Space-Cove) page for the full breakdown of the cove and its buildings.
 
 ## Tips
 

@@ -25,7 +25,7 @@ Don't leave pirates as Mozzos if you have open role slots - even a mediocre pira
 
 ## 4. Play Games
 
-Basketball games are the core of the experience. Check the [Games](Games) page for details on positions, tactics, and how matches play out. You can challenge nearby teams or set up **auto-accept** in your team panel so your crew automatically plays local challenges. Try to play at least once a day: games build your team's reputation, which affects hiring costs and various other bonuses.
+Basketball games are the core of the experience. Check the [Games](Games) page for details on positions, tactics, and how matches play out. You can challenge nearby teams or set up **auto-accept** in your team panel so your crew automatically plays local challenges. Try to play at least once a day: games build your team's reputation, which affects fan turnout at your games and various other bonuses.
 
 <table border="4"><tr><td bgcolor="#374B55">
 <b><it>Attention!</it></b> Your crew's average tiredness must be below a threshold to accept challenges.
@@ -50,7 +50,7 @@ Once you own an asteroid, prioritize building a **Teleportation Pad** on it. Thi
 
 ## 8. Work Toward a Space Cove
 
-The endgame goal is building a **Space Cove** on one of your asteroids. It's expensive (180,000 Satoshi, 220 Scraps, 100 Gold) and takes 3 days, but it opens your asteroid to other players and lets you host [tournaments](Tournaments).
+The endgame goal is building a **[Space Cove](Space-Cove)** on one of your asteroids. It's expensive (180,000 Satoshi, 220 Scraps, 100 Gold) and takes 3 days, but it opens your asteroid to other players and unlocks its own buildings: a market, a tavern for recruiting pirates, and a stadium for hosting [tournaments](Tournaments).
 
 ## Tips
 

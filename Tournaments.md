@@ -2,7 +2,7 @@ Tournaments are knockout competitions between crews and the game's main endgame 
 
 ## Hosting a tournament
 
-To organize a tournament you need a finished [Space Cove](Asteroids#space-cove), and you have to be parked on the asteroid where it's built. From the space cove panel you can open one of two formats:
+To organize a tournament you need a [Space Cove](Space-Cove) with a **Stadium** built in it, and you have to be parked on the asteroid where it's built. A finished cove alone is no longer enough. From the space cove panel you can open one of two formats:
 
 | Format | Hotkey | Teams | Registration window |
 |---|---|---|---|
@@ -27,4 +27,4 @@ The **Tournaments** panel lets you cycle between All, Active, and Past tournamen
 
 - Rest your roster and top up morale before registrations close: tournament games are scheduled every 30 minutes, so tiredness builds up across rounds;
 - A Quick tournament is a great low-commitment way to learn the format: 4 crews, a 5-minute window, and you're playing;
-- Hosting takes a [Space Cove](Asteroids#space-cove), which is a serious investment, so most crews will play in other people's tournaments long before running their own.
+- Hosting takes a [Space Cove](Space-Cove) with a Stadium, a serious investment, so most crews will play in other people's tournaments long before running their own.

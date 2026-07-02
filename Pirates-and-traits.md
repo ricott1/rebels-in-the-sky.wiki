@@ -42,9 +42,10 @@ The legendary trait of the Emperor's crew. Crumiros have a floor on their morale
 
 Free pirates can be found on planets and hired from the Pirates panel. The hiring cost depends on:
 - The pirate's average skill level
-- Their age relative to their population's lifespan (younger = more expensive)
-- Their reputation compared to your team's reputation
-- Whether they have a special trait (traits increase the cost)
+- Their age relative to their population's lifespan (younger costs more, past their peak costs less)
+- Whether they have a special trait (special-trait pirates cost more, scaled by their reputation)
+
+Your team's reputation no longer affects hiring costs.
 
 ## Training
 
