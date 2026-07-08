@@ -17,7 +17,7 @@ Every planet has a market where you can buy and sell resources. Prices fluctuate
 Asteroids have no market of their own. To trade out among the asteroids, build a [Space Cove](Space-Cove) with the Market building.
 
 A few things to keep in mind:
-- Your Captain's Trade Price bonus directly affects the buy and sell prices you get. A better Captain means better deals;
+- Your Captain's Bargaining bonus directly affects the buy and sell prices you get. A better Captain means better deals;
 - Prices update periodically with slight randomization;
 - Storage space is limited by your [spaceship's](Spaceships) cargo hold. Plan accordingly before buying in bulk;
 - Fuel has its own dedicated tank and doesn't eat into cargo space.
@@ -29,7 +29,7 @@ A few things to keep in mind:
 Besides trading, there are several ways to gather resources:
 
 - **Space adventures**: Destroy asteroids and enemies to collect fragments of Scraps, Gold, Fuel, and Rum. The longer you survive, the better the loot;
-- **Exploration**: Send your crew to explore the planet you're orbiting. Your Pilot's Exploration bonus affects how much you find;
+- **Exploration**: Send your crew to explore the planet you're orbiting. Your Pilot's Scouting bonus affects how much you find;
 - **Asteroids**: Your own asteroids contain resources that can be mined over time.
 
 ## What Resources Are Used For

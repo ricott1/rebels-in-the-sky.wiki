@@ -47,6 +47,18 @@ Free pirates can be found on planets and hired from the Pirates panel. The hirin
 
 Your team's reputation no longer affects hiring costs.
 
+## Scouting
+
+You don't automatically see everything about a pirate outside your own crew. Their card is partly hidden until you've **scouted** them, and each pirate has their own scouting level that rises the more you learn about them.
+
+The five category star ratings (Athletics, Offense, Defense, Technical, Mental) are always visible. Hidden until scouted are the individual skill values, which show as `--`, and the pirate's fitness for each court position. As their scouting level climbs, more individual skills are revealed - the pirate's strongest positions show first - until the whole card is exposed.
+
+Your own crew is always fully scouted, and hiring a pirate reveals everything about them at once. For everyone else, scouting builds up in a few ways:
+
+- **Reputation**: well-known pirates start out more scouted, so a famous free agent already shows more than an unknown one;
+- **Playing games**: every game against a team scouts that team's pirates a little, at a rate set by your Pilot's [Scouting bonus](Crew-roles#pilot) - a better Pilot learns opponents faster;
+- Pirates you meet over the P2P network keep the highest scouting level you've reached for them.
+
 ## Training
 
 You can set a training focus for your crew from the team panel. Training focuses improve specific skill groups:

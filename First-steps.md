@@ -17,7 +17,7 @@ You need at least 5 pirates to play games, but having more pirates guarantees yo
 Once you have a few pirates, assign them to [crew roles](Crew-roles). The key early roles are:
 
 - **Captain**: Pick someone with high Charisma for better trade prices and reputation
-- **Pilot**: High Vision and Quickness help with exploration and travel speed
+- **Pilot**: High Vision helps travel, exploration, and scouting rival pirates; Quickness adds travel speed
 - **Doctor**: Speeds up training and tiredness recovery
 - **Engineer**: Reduces upgrade build times and boosts weapon damage in adventures
 

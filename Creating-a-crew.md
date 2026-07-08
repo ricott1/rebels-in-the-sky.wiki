@@ -49,7 +49,7 @@ All ships start with a full fuel tank, no storage unit, no shield, and no shoote
 
 ## 5. Hire Your Starting Pirates
 
-You begin with a budget of **120,000 satoshi** to hire exactly **5 pirates** from the population on your home planet. Pirates are sorted by hire cost (highest first).
+You begin with a budget of **100,000 satoshi** to hire exactly **5 pirates** from the population on your home planet. Pirates are sorted by hire cost (highest first).
 
 Your remaining balance is shown on screen and updates as you select pirates. It turns red if you overspend - you can't proceed with a negative balance. Whatever satoshi you don't spend is lost, so **spend all of it**. After creation your balance resets to 0 regardless.
 

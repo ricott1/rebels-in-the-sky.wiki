@@ -7,15 +7,15 @@ The face of the crew. A good Captain gets you better deals at the market and att
 
 | Bonus | Formula |
 |-------|---------|
-| Trade Price | 50% Charisma + 25% Aggression + 25% Intuition |
+| Bargaining | 45% Charisma + 25% Aggression + 30% Reputation |
 | Reputation | 75% Charisma + 15% Aggression + 10% Strength - 1.25x with **Showpirate** trait |
 
 ### Pilot
-Your navigator. A skilled Pilot finds more loot during exploration and gets the ship moving faster between planets.
+Your navigator. A skilled Pilot finds more loot during exploration, [scouts](Pirates-and-traits#scouting) rival pirates faster after games, and gets the ship moving faster between planets.
 
 | Bonus | Formula |
 |-------|---------|
-| Exploration | 15% Stamina + 15% Steal + 70% Vision |
+| Scouting | 15% Offense rating + 15% Defense rating + 50% Vision + 20% Intuition |
 | Spaceship Speed | 75% Quickness + 25% Vision |
 
 ### Doctor
@@ -43,6 +43,6 @@ Each bonus starts at a base of 1.0x and scales with the assigned pirate's releva
 
 ## Tips
 
-- When assigning a Pilot, prioritize Vision and Quickness for fast travel, or Vision and Steal for better exploration rewards;
+- When assigning a Pilot, prioritize Vision and Quickness for fast travel, or Vision and Intuition (plus solid all-around offense and defense) for better exploration rewards and faster scouting;
 - A Captain with high Charisma is always a good pick since it contributes to both Captain bonuses;
 - Reassigning a Pilot or Engineer while travelling or upgrading will recalculate remaining durations based on the new bonus, so you can speed things up by swapping in a better pirate mid-flight or mid-upgrade.
