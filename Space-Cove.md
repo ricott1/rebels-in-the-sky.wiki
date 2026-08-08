@@ -11,7 +11,7 @@ The cove is built on an asteroid your crew has settled, while your team is stati
 | **Cost** | 180,000 Satoshi, 220 Scraps, 100 Gold |
 | **Build time** | 3 days |
 
-You can only build **one** Space Cove across all your asteroids. Your Engineer's Upgrades bonus reduces the construction time, so assign a skilled Engineer before starting.
+You can only build **one** Space Cove across all your asteroids. When you start the build you get to **name** your cove: that's the name other crews will see in their galaxy, so make it count. Your Engineer's Upgrades bonus reduces the construction time, so assign a skilled Engineer before starting.
 
 When construction finishes, the cove automatically gains a **Teleportation Pad**, so you can teleport to it for 1 Rum per crew member without building a pad separately. A finished cove also opens the asteroid to the network: other crews can travel to it, and it appears in their galaxy. In turn, you can travel out to the coves other crews have opened, which is how you reach other players to trade, play games, and join tournaments.
 
@@ -30,7 +30,7 @@ Granted automatically when the cove is completed. It lets any crew travel to the
 | **Cost** | 80,000 Satoshi, 60 Scraps, 5 Gold, 25 Rum |
 | **Build time** | 2 days |
 
-Adds a market to the cove where resources can be bought and sold, just like a market on a populated planet. Asteroids have no market otherwise, so this is the only way to trade out among them. See [Resources and trading](Resources-and-trading) for how markets work.
+Adds a market to the cove where resources can be bought and sold, just like a market on a populated planet. Asteroids have no market otherwise, so this is the only way to trade out among them. Prices at a cove come with a wider gap between buying and selling than on a planet, so it's handy rather than lucrative. See [Resources and trading](Resources-and-trading) for how markets work.
 
 ### Stadium
 
@@ -39,7 +39,7 @@ Adds a market to the cove where resources can be bought and sold, just like a ma
 | **Cost** | 70,000 Satoshi, 220 Scraps, 80 Gold |
 | **Build time** | 1 week |
 
-Required to host [tournaments](Tournaments). A finished cove is no longer enough on its own: without a Stadium you cannot organize your own tournaments.
+Required to host [tournaments](Tournaments). A finished cove is no longer enough on its own: without a Stadium you cannot organize your own tournaments. Each tournament you then open costs 1 Gold.
 
 ### Tavern
 

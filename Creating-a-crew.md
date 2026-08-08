@@ -40,6 +40,9 @@ Choose one of three starting spaceships:
 | ![Bresci](images/bresci.png)      | ![Orwell](images/orwell.png) | ![Ibarruri](images/ibarruri.png) |
 | Single engine                     | Single engine                | Double engine                    |
 | Cheapest option, minimal features | Mid-range, standard hull     | Better engines, more mobility    |
+| 38,100 sat                        | 43,080 sat                   | 51,000 sat                       |
+
+The ship comes out of the same budget you use to hire pirates, so a fancier hull means a cheaper crew.
 
 All ships start with a full fuel tank, no storage unit, no shield, and no shooter. You'll upgrade these later - see [Spaceships](Spaceships) for details.
 
@@ -49,9 +52,11 @@ All ships start with a full fuel tank, no storage unit, no shield, and no shoote
 
 ## 5. Hire Your Starting Pirates
 
-You begin with a budget of **100,000 satoshi** to hire exactly **5 pirates** from the population on your home planet. Pirates are sorted by hire cost (highest first).
+You start the whole creation with **90,000 satoshi**, and by now the spaceship has already taken its cut. Whatever is left goes on exactly **5 pirates** from the population on your home planet. Pirates are sorted by hire cost (highest first).
 
 Your remaining balance is shown on screen and updates as you select pirates. It turns red if you overspend - you can't proceed with a negative balance. Whatever satoshi you don't spend is lost, so **spend all of it**. After creation your balance resets to 0 regardless.
+
+Keep in mind that a pirate's hire cost also drives their daily [salary](Pirates-and-traits#salaries): an expensive starting five will be expensive to keep around, and you start with an empty treasury.
 
 Don't overthink this and grab pirates that cover a spread of skills. You can always hire more later.
 

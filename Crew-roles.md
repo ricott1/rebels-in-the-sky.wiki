@@ -1,5 +1,7 @@
 Every pirate in your crew can be assigned to one of five roles. Each role (except Mozzo) provides two team-wide bonuses based on the assigned pirate's skills. The better the pirate's relevant skills, the stronger the bonus for the whole crew.
 
+Roles are set from the Role column of the roster table in your team panel: open the dropdown on a pirate's row, or use the hotkeys `c` (Captain), `p` (Pilot), `d` (Doctor), `e` (Engineer), `m` (Mozzo). Only one pirate can hold each role, so assigning a new one demotes the old.
+
 ## Roles
 
 ### Captain
@@ -40,6 +42,8 @@ Entry-level crew members. Mozzos don't provide any team bonuses, but they can be
 ## How bonuses work
 
 Each bonus starts at a base of 1.0x and scales with the assigned pirate's relevant skills. The maximum skill value is 20, so a pirate with perfect skills in the right areas can push a bonus up to 2.0x. Pirates with certain [special traits](Pirates-and-traits) can push this even further with a 25% multiplier on specific bonuses.
+
+A knocked out pirate (fully exhausted or passed out drunk) provides no bonus at all: their role drops back to 1.0x until they recover. Don't let your Pilot drink themselves under the table right before a long trip.
 
 ## Tips
 

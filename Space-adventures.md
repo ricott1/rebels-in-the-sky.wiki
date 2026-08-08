@@ -1,6 +1,6 @@
 Space adventures are an easy way to bootstrap your crew. You can collect resources which can be later sold in the market, and by surviving only a couple minutes, your crew may discover asteroids to settle in. 
 
-Space adventures can be started from your team panel, in the Info subpanel.
+Space adventures can be started from your team panel, in the Info subpanel. Pirates who love space also come back more satisfied with the crew, so adventures are a decent way to keep a spacefaring roster happy (and a bad way to treat a homebody).
 
 
 <table border="4"><tr><td bgcolor="#374B55">
@@ -75,4 +75,4 @@ More storage lets you carry more loot home, but every unit of cargo in your hold
 - Watch your charge meter. If it empties, you lose weapons, shield, and your collector magnet all at once;
 - Don't get greedy. Press `x` to return to base before your durability gets too low;
 - Enemy ships drop the best loot, but they're dangerous. A good shield and shooter make the fight much easier;
-- Surviving past 2 minutes gives you a chance to discover asteroids, which is one of the most valuable things in the game.
+- Surviving past 90 seconds gives you a chance to claim an asteroid, which is one of the most valuable things in the game. Past 2 minutes an enemy ship joins in, so that window is where the good runs happen.

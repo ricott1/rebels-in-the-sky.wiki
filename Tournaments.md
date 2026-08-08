@@ -2,7 +2,7 @@ Tournaments are knockout competitions between crews and the game's main endgame 
 
 ## Hosting a tournament
 
-To organize a tournament you need a [Space Cove](Space-Cove) with a **Stadium** built in it, and you have to be parked on the asteroid where it's built. A finished cove alone is no longer enough. From the space cove panel you can open one of two formats:
+To organize a tournament you need a [Space Cove](Space-Cove) with a **Stadium** built in it, and you have to be parked on the asteroid where it's built. A finished cove alone is no longer enough. Each tournament you open also costs **1 Gold**. From the space cove panel you can open one of two formats:
 
 | Format | Hotkey | Teams | Registration window |
 |---|---|---|---|
@@ -21,7 +21,9 @@ Any crew can sign up for an open tournament while registrations are still open (
 
 ## Following the action
 
-The **Tournaments** panel lets you cycle between All, Active, and Past tournaments, browse the brackets, and register your team. You can watch live or finished tournament games from the Games panel, and scout your likely opponents in the Crews panel before you sign up.
+The **Tournaments** panel lets you cycle between All, Active, and Past tournaments, browse the brackets, and register your team. The Past view keeps every tournament that has finished, yours and other crews', so you can go back and read old brackets. You can watch live or finished tournament games from the Games panel, and scout your likely opponents in the Crews panel before you sign up.
+
+Tournament games are also gentler on the crew than normal ones: your pirates get a chunk of tiredness back before each game, and they train less from tournament minutes than from regular ones.
 
 ## Tips
 

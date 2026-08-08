@@ -91,39 +91,70 @@
 
 <p>A legendary drinker. When a Spugna drinks Rum, their morale instantly goes to maximum. It is said that a drunk Spugna pilot could bring you somewhere unexpected... They can keep drinking even at max morale.</p>
 <h3 id="crumiro">Crumiro</h3>
-<p>The legendary trait of the Emperor&#39;s crew. Crumiros have a floor on their morale (it won&#39;t drop below 15%) and their tiredness caps at 85%. However, they cannot be trained and their reputation is fixed at 0. You won&#39;t find these in the wild.</p>
+<p>The legendary trait of the Emperor&#39;s crew. Crumiros have a floor on their morale (it won&#39;t drop below 15%) and their tiredness caps at 85%. They work for free and never get fed up enough to leave. However, they cannot be trained and their reputation is fixed at 0. You won&#39;t find these in the wild.</p>
 <h2 id="hiring-pirates">Hiring Pirates</h2>
 <p>Free pirates can be found on planets and hired from the Pirates panel. The hiring cost depends on:</p>
 <ul>
-<li>The pirate&#39;s average skill level</li>
+<li>The pirate&#39;s average skill level (this dominates everything else)</li>
+<li>How good their best court positions are - a specialist who fits somewhere is worth more than a generalist who fits nowhere</li>
 <li>Their age relative to their population&#39;s lifespan (younger costs more, past their peak costs less)</li>
-<li>Whether they have a special trait (special-trait pirates cost more, scaled by their reputation)</li>
+<li>Their reputation, and whether they have a special trait (special-trait pirates cost more, scaled by their reputation)</li>
 </ul>
-<p>Your team&#39;s reputation no longer affects hiring costs.</p>
+<p>Your team&#39;s reputation doesn&#39;t affect hiring costs. Hiring resets a pirate&#39;s morale and satisfaction to a happy starting point, and reveals their whole card at once.</p>
+<p>You can&#39;t hire or fire anyone while your crew is playing a game.</p>
 <h2 id="scouting">Scouting</h2>
 <p>You don&#39;t automatically see everything about a pirate outside your own crew. Their card is partly hidden until you&#39;ve <strong>scouted</strong> them, and each pirate has their own scouting level that rises the more you learn about them.</p>
-<p>The five category star ratings (Athletics, Offense, Defense, Technical, Mental) are always visible. Hidden until scouted are the individual skill values, which show as <code>--</code>, and the pirate&#39;s fitness for each court position. As their scouting level climbs, more individual skills are revealed - the pirate&#39;s strongest positions show first - until the whole card is exposed.</p>
+<p>The five category star ratings (Athletics, Offense, Defense, Technical, Mental) are always visible. Hidden until scouted are:</p>
+<ul>
+<li><strong>Individual skill values</strong>, which show as <code>--</code>. They are revealed a few at a time, in an order that&#39;s random but fixed per pirate, until the whole card is exposed;</li>
+<li><strong>Court position fitness</strong>, revealed best-position-first: you learn where a pirate shines before you learn where they&#39;re useless;</li>
+<li><strong>Potential</strong>, shown as a range of tiers (from <em>washed-up</em> to <em>galactic talent</em>) that narrows as you scout, down to a single tier when you know them fully;</li>
+<li><strong>Special traits</strong>, which stay hidden until the pirate is about half scouted.</li>
+</ul>
 <p>Your own crew is always fully scouted, and hiring a pirate reveals everything about them at once. For everyone else, scouting builds up in a few ways:</p>
 <ul>
 <li><strong>Reputation</strong>: well-known pirates start out more scouted, so a famous free agent already shows more than an unknown one;</li>
 <li><strong>Playing games</strong>: every game against a team scouts that team&#39;s pirates a little, at a rate set by your Pilot&#39;s <a href="Crew-roles.html#pilot">Scouting bonus</a> - a better Pilot learns opponents faster;</li>
 <li>Pirates you meet over the P2P network keep the highest scouting level you&#39;ve reached for them.</li>
 </ul>
+<h2 id="salaries">Salaries</h2>
+<p>Every pirate in your crew is paid once a day out of your treasury, and the info subpanel shows the daily total (in red if you can&#39;t cover it). A pirate&#39;s salary scales with what they&#39;d cost to hire, their average skill, their reputation, and how much they <a href="#opinions-and-satisfaction">care about gold</a> - a greedy star is the most expensive thing you can own.</p>
+<p>If your balance doesn&#39;t cover the bill, the game takes whatever you have and every unpaid pirate loses satisfaction, in proportion to how much of the payroll you missed. Keep playing games: gate receipts are what pays the crew. <a href="#crumiro">Crumiros</a> work for free.</p>
+<h2 id="opinions-and-satisfaction">Opinions and satisfaction</h2>
+<p>Every pirate is born with a few strong opinions (up to four) about the galaxy: <strong>space</strong>, <strong>drinking</strong>, <strong>games</strong>, <strong>gold</strong>, and the various <a href="#populations">populations</a> - Galdari in particular tend to look down on everyone else, humans included. Their card lists what they really like and really dislike.</p>
+<p>Doing something a pirate cares about &quot;satisfies&quot; that opinion and makes them happier with the crew:</p>
+<ul>
+<li>Playing a game satisfies <strong>games</strong>;</li>
+<li>Drinking Rum satisfies <strong>drinking</strong>;</li>
+<li>Getting a Kg of Gold (<code>g</code> from the pirate&#39;s card, costs 1 Gold) satisfies <strong>gold</strong>, and so does getting paid on time;</li>
+<li>Exploring or going on a <a href="Space-adventures.html">space adventure</a> satisfies <strong>space</strong>.</li>
+</ul>
+<p>Repeating the same thing twice in a row does little: an opinion only pays out in full once it hasn&#39;t been touched for about a day. And a pirate who <em>dislikes</em> something gets unhappier when you make them do it - dragging a homebody on adventure after adventure is not a favour.</p>
+<p>Population opinions work differently: they don&#39;t get satisfied, they just colour how pirates treat each other. On the court, a pirate passes more often to teammates from a population they like, and freezes out the ones they don&#39;t.</p>
+<p><strong>Satisfaction</strong> is the pirate&#39;s overall opinion of your crew, shown on their card (&quot;content with the crew&quot;, &quot;fed up with the crew&quot;, ...). It matters a lot:</p>
+<ul>
+<li>It <strong>caps morale</strong>: max morale is satisfaction plus half the pirate&#39;s Charisma, so an unhappy pirate can drink all the Rum in the galaxy and stay flat. It also cushions morale losses;</li>
+<li>It drifts slowly downward every day, and drops faster when a pirate sits out a game, when their morale hits zero, or when salaries go unpaid;</li>
+<li>Below a low threshold, a pirate can <strong>quit your crew</strong> on any given day, and the chance grows the unhappier they are.</li>
+</ul>
+<p>Firing a pirate leaves a grudge: they remember how they felt about your crew, minus a hefty malus. Pirates remember their old crews in general, so a pirate you rehire picks up roughly where you left off (plus a small honeymoon bonus).</p>
 <h2 id="training">Training</h2>
-<p>You can set a training focus for your crew from the team panel. Training focuses improve specific skill groups:</p>
+<p>Pirates train by playing. Each one has their own training focus, set from the Training column of the roster table (or with <code>T</code> on the selected pirate), which steers where the experience goes:</p>
 <ul>
 <li><strong>Athletics</strong>: Quickness, Vertical, Strength, Stamina</li>
 <li><strong>Offense</strong>: Brawl, Close Range, Medium Range, Long Range</li>
 <li><strong>Defense</strong>: Steal, Block, Perimeter, Interior</li>
 <li><strong>Technical</strong>: Passing, Handling, Post Moves, Rebounds</li>
 <li><strong>Mental</strong>: Vision, Aggression, Intuition, Charisma</li>
+<li><strong>A court position</strong>: pushes that position&#39;s fitness instead of raw skills</li>
 </ul>
-<p>Training speed is affected by the <a href="Crew-roles.html#doctor">Doctor&#39;s Training bonus</a>.</p>
+<p>Training speed is affected by the <a href="Crew-roles.html#doctor">Doctor&#39;s Training bonus</a>, and by how far the pirate still is from their potential. Gains are applied once a day with a bit of randomness on top, so two identical days won&#39;t give identical results. Skills also decay slightly every day, faster for old pirates, so a crew that never plays slowly rots.</p>
 <h2 id="drinking-and-drunkenness">Drinking and drunkenness</h2>
 <p>Pirates can drink rum to keep their spirits up. From a pirate&#39;s panel, the <strong>Drink</strong> action (<code>D</code>) downs one liter of <a href="Resources-and-trading.html">Rum</a> for a big morale boost, but it also raises that pirate&#39;s <strong>drunkenness</strong>.</p>
 <p>The drunker a pirate is, the higher the chance the next drink leaves them <strong>wasted</strong>: their tiredness shoots straight to maximum and they pass out drunk. They recover no tiredness while drunk, so they stay knocked out until they sober up, after which their tiredness wears off as usual. High Stamina pirates hold their liquor better and get wasted less often. Drunkenness otherwise wears off slowly over time.</p>
 <p>Drunkenness matters in games too: drunk pirates on the court raise the chance of a <a href="Games.html#brawls">brawl</a> breaking out, so a tipsy lineup is a rowdy one.</p>
-<p>Pirates also drink on their own during games. Your team&#39;s <a href="Games.html#in-game-drinking-r">in-game drinking</a> setting controls how much rum the crew brings to a match and how readily benched pirates take a swig, with low-morale pirates drinking the most. The same wasted risk applies, so a pirate can drink themselves out of the rest of the game.</p>
+<p>Pirates also drink on their own, without asking you. While the crew is idle (not in a game or a tournament), someone will occasionally raid the Rum stock, and the pirates who love drinking are the likeliest culprits.</p>
+<p>The same happens during games: your team&#39;s <a href="Games.html#in-game-drinking-r">in-game drinking</a> setting controls how much rum the crew brings to a match and how readily benched pirates take a swig, with low-morale pirates and heavy drinkers going first. The usual wasted risk applies, so a pirate can drink themselves out of the rest of the game.</p>
 <p>The <a href="#spugna">Spugna</a> trait is the exception. Spugnas get drunk ten times more slowly, their morale jumps straight to maximum whenever they drink, and a Spugna <strong>Pilot</strong> who gets wasted while travelling or exploring can open a portal to a random planet.</p>
 </main>
 </body>

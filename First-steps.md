@@ -12,6 +12,8 @@ Check the Pirates panel for free agents on the planet you're orbiting. Early on,
 
 You need at least 5 pirates to play games, but having more pirates guarantees you have some extra players during a game, so fill up your crew as soon as you can afford it.
 
+Every pirate also draws a daily [salary](Pirates-and-traits#salaries), so don't hire a crew you can't pay. The info subpanel shows your treasury and your total salaries per day.
+
 ## 3. Assign Crew Roles
 
 Once you have a few pirates, assign them to [crew roles](Crew-roles). The key early roles are:
@@ -25,7 +27,7 @@ Don't leave pirates as Mozzos if you have open role slots - even a mediocre pira
 
 ## 4. Play Games
 
-Basketball games are the core of the experience. Check the [Games](Games) page for details on positions, tactics, and how matches play out. You can challenge nearby teams or set up **auto-accept** in your team panel so your crew automatically plays local challenges. Try to play at least once a day: games build your team's reputation, which affects fan turnout at your games and various other bonuses.
+Basketball games are the core of the experience. Check the [Games](Games) page for details on positions, tactics, and how matches play out. You can challenge nearby teams or set up **auto-accept** in your team panel so your crew automatically plays local challenges. Try to play at least once a day: games are your main source of income, they build your team's reputation (which brings more fans, and more fans means more money), and pirates who play regularly stay happier.
 
 <table border="4"><tr><td bgcolor="#374B55">
 <b><it>Attention!</it></b> Your crew's average tiredness must be below a threshold to accept challenges.
@@ -51,6 +53,15 @@ Once you own an asteroid, prioritize building a **Teleportation Pad** on it. Thi
 ## 8. Work Toward a Space Cove
 
 The endgame goal is building a **[Space Cove](Space-Cove)** on one of your asteroids. It's expensive (180,000 Satoshi, 220 Scraps, 100 Gold) and takes 3 days, but it opens your asteroid to other players and unlocks its own buildings: a market, a tavern for recruiting pirates, and a stadium for hosting [tournaments](Tournaments).
+
+## Keeping the crew paid and happy
+
+Pirates are not furniture: they have [opinions](Pirates-and-traits#opinions-and-satisfaction) and they get fed up. Two things will bite you if you ignore them:
+
+- **Salaries** are paid once a day out of your treasury. If you can't cover them, everyone loses satisfaction and you get a warning popup. A day or two is survivable, a week is not;
+- **Satisfaction** slowly drifts down on its own and drops faster when pirates sit out games, when their morale bottoms out, or when salaries go unpaid. A pirate who stays unhappy long enough will simply walk off your ship.
+
+Cheap ways to keep them sweet: play games, give them Rum (`D` from their card), hand a Kg of Gold to someone who loves gold (`g`), and go exploring or on adventures if they love space. Each pirate likes different things, and their card lists them.
 
 ## Tips
 

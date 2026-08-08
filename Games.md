@@ -8,6 +8,15 @@ Games are auto-simulated basketball matches: 4 quarters of 10 minutes each with 
 - Accept incoming challenges manually or enable auto-accept from your Own Team panel
 - You need at least 5 pirates to play
 - Games can be played against local AI teams and network (P2P) teams
+- You can't hire, fire, or trade while a game is running
+
+## Money and Fans
+
+Games are how you pay the bills. Each team takes home **500 satoshi plus 24 per fan in attendance**, so turnout is everything.
+
+Attendance starts from a base of 60 and grows steeply with the combined reputation of the two crews, multiplied by the population of the planet you're playing on, give or take 20% of randomness. [Showpirates](Pirates-and-traits#showpirate) in the lineup pull in extra fans on top of that.
+
+Two practical consequences: playing on a busy planet pays much better than playing in the middle of nowhere, and a good [Captain](Crew-roles#captain) pays for themselves twice over, since the Reputation bonus grows your reputation faster and reputation is what fills the stands.
 
 ## Positions
 
@@ -19,9 +28,9 @@ Games are auto-simulated basketball matches: 4 quarters of 10 minutes each with 
 | PF (Power Forward) | Post Moves, Strength, Block, Interior Defense, Rebounds, Brawl, Aggression |
 | C (Center) | Post Moves, Rebounds, Close Range, Strength, Block, Interior Defense |
 
-Assign pirates to positions that match their strengths using the team panel or auto-assign.
+Assign positions from the Position column of the roster table (hotkeys `1` to `7` on the selected pirate), or let the game sort it out with auto-assign (`a`). The first five pirates in the list start, the rest are your bench.
 
-On top of raw skills, each pirate has a **position fitness** for every spot on the court. Their effective rating in a position is their skill there scaled by how fit they are for it, so a pirate played out of position underperforms until they settle in. Fitness rises the more a pirate plays a position and slowly fades for positions they don't use. The [game position fluidity](#game-position-fluidity-g) setting decides how strictly the game respects it.
+On top of raw skills, each pirate has a **position fitness** for every spot on the court. Their effective rating in a position is their skill there scaled by how fit they are for it, so a pirate played out of position underperforms until they settle in. Fitness rises the more a pirate plays a position and slowly fades for positions they don't use. The [game position fluidity](#game-position-fluidity-p) setting decides how strictly the game respects it.
 
 ## Tactics
 
@@ -38,9 +47,9 @@ Set your tactic from the team panel with the `t` hotkey.
 
 ## Team Settings
 
-Besides the tactic, the team panel lets you tune three more settings that shape how your crew behaves during games. Like the tactic, they're set beforehand and can only be changed while you're not mid-game.
+Besides the tactic, the team panel lets you tune three more settings that shape how your crew behaves during games. Each is a dropdown in the team panel; like the tactic, they're set beforehand and can only be changed while you're not mid-game.
 
-### Substitution tendency (`s`)
+### Substitution tendency (`S`)
 
 Controls how readily tired starters are swapped out for rested bench players.
 
@@ -52,7 +61,7 @@ Controls how readily tired starters are swapped out for rested bench players.
 
 A higher tendency keeps fresh legs on the court at the cost of giving your starters fewer minutes; a lower tendency rides your best five harder. See **Tiredness and Substitutions** below for how fatigue works.
 
-### Game position fluidity (`g`)
+### Game position fluidity (`P`)
 
 Controls how strictly the game keeps pirates in the positions they're most fit for, both when setting the lineup and when substituting.
 
@@ -74,7 +83,7 @@ Decides how much rum your crew brings to a game and how freely benched pirates d
 | Normal | Bring 1 liter of rum per pirate, for the occasional bench swig |
 | High | Bring 2 liters of rum per pirate; the bench drinks often |
 
-The rum is set aside from your stock when the game starts, and whatever isn't drunk is returned afterwards, so you only lose the bottles actually downed. When a pirate is substituted out, they may take a swig on the bench: low-morale pirates drink most readily, and each drink follows the usual rules - a morale boost, but a chance of getting **wasted** (tiredness maxed, knocking them out of the game). A pirate drinks at most once per game on Normal and twice on High. More rum flowing also means more [drunkenness](Pirates-and-traits#drinking-and-drunkenness) on the floor, which raises the brawl chance.
+The rum is set aside from your stock when the game starts, and whatever isn't drunk is returned afterwards, so you only lose the bottles actually downed. When a pirate is substituted out, they may take a swig on the bench: low-morale pirates and pirates who [love drinking](Pirates-and-traits#opinions-and-satisfaction) reach for the bottle most readily, and each drink follows the usual rules - a morale boost, but a chance of getting **wasted** (tiredness maxed, knocking them out of the game). A pirate drinks at most once per game on Normal and twice on High. More rum flowing also means more [drunkenness](Pirates-and-traits#drinking-and-drunkenness) on the floor, which raises the brawl chance.
 
 ## How Plays Work
 
@@ -85,6 +94,8 @@ The rum is set aside from your stock when the game starts, and whatever isn't dr
 - **Fastbreak**: Quick transition. Uses Quickness, Ball Handling, Aggression vs Quickness, Aggression, Intuition, Steal.
 
 Each play can result in an attacking advantage (open shot), neutral contest, defensive stop, or steal/turnover. The outcome leads to a shot attempt or change of possession.
+
+Who gets the ball isn't purely tactical either: a pirate is more likely to pass to teammates from a population they like, and will happily ignore one they can't stand. A crew full of mutual grudges shares the ball badly. See [opinions](Pirates-and-traits#opinions-and-satisfaction).
 
 ## Shooting
 
@@ -100,7 +111,7 @@ After a missed shot, a rebound battle happens. Uses Vertical, height, and Reboun
 
 ## Brawls
 
-Physical confrontations that can break out during play (~4.5% base chance per action, modified by tactic). Uses Brawl, Strength, Aggression. Winner gains morale, loser loses morale and takes tiredness damage. Killer trait pirates add their reputation to brawl rolls and are twice as likely to be selected for brawls.
+Physical confrontations that can break out during play (~4% base chance per action, modified by tactic). Uses Brawl, Strength, Aggression. Both pirates take tiredness damage; the winner gains morale and the loser loses noticeably more than the winner gained, so a crew that keeps losing fights spirals. A draw leaves both slightly worse off. Killer trait pirates add their reputation to brawl rolls and are twice as likely to be selected for brawls.
 
 Drunk pirates on the court also raise the brawl chance: the drunker your lineup, the more likely a fight breaks out (see [Drinking and drunkenness](Pirates-and-traits#drinking-and-drunkenness)).
 
@@ -123,7 +134,13 @@ If regulation ends with the score level, there's no coin flip to break the tie -
 - Higher morale = higher floor on performance rolls (players with good morale won't have bad rolls).
 - Morale changes during games from brawl outcomes, scoring runs, etc.
 - High Charisma reduces morale penalties by up to 50%.
+- Morale can never climb above a pirate's [satisfaction](Pirates-and-traits#opinions-and-satisfaction) with your crew (plus half their Charisma), so an unhappy roster plays with a low ceiling no matter how much Rum you pour.
+- Pirates get a morale bump right before tip-off based on how many of their own people live on the planet hosting the game: playing in front of your own kind feels good.
 - **Team momentum**: scoring without reply builds momentum that adds a morale bonus to your shots. The longer the unanswered run, the bigger the boost, and a high-Reputation Captain amplifies it. Conceding a basket resets the run.
+
+## After the Game
+
+Everyone who took the court gets a morale boost, gains experience toward [training](Pirates-and-traits#training), builds reputation, and has their **games** opinion satisfied - pirates want to play. The flip side: crew members left out of the squad entirely (beyond the 7 who travel to the game) lose a bit of [satisfaction](Pirates-and-traits#opinions-and-satisfaction) each time. Playing a game also scouts the opposing crew a little.
 
 ## Special Traits in Games
 
@@ -136,6 +153,7 @@ See [Pirates and traits](Pirates-and-traits) for full details.
 
 ## Tips
 
+- Games pay the bills. If your daily [salaries](Pirates-and-traits#salaries) are outrunning your treasury, the answer is usually "play more games, on busier planets"
 - More than 5 pirates means bench players who can sub in - this matters in long or tiring games
 - Match your tactic to your roster: Shooters if you have Long Range specialists, Big Pirates if your crew is strong and tall
 - Balanced is the safest default - it's the gentlest on stamina
