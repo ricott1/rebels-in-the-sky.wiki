@@ -132,9 +132,9 @@ If regulation ends with the score level, there's no coin flip to break the tie -
 ## Morale in Games
 
 - Higher morale = higher floor on performance rolls (players with good morale won't have bad rolls).
+- That floor is capped by a pirate's [satisfaction](Pirates-and-traits#opinions-and-satisfaction) with your crew plus half their Charisma: a fed-up pirate plays as if their morale were that low, no matter how much Rum you pour.
 - Morale changes during games from brawl outcomes, scoring runs, etc.
-- High Charisma reduces morale penalties by up to 50%.
-- Morale can never climb above a pirate's [satisfaction](Pirates-and-traits#opinions-and-satisfaction) with your crew (plus half their Charisma), so an unhappy roster plays with a low ceiling no matter how much Rum you pour.
+- Satisfaction also cushions morale penalties: the happier a pirate is with the crew, the less each malus stings.
 - Pirates get a morale bump right before tip-off based on how many of their own people live on the planet hosting the game: playing in front of your own kind feels good.
 - **Team momentum**: scoring without reply builds momentum that adds a morale bonus to your shots. The longer the unanswered run, the bigger the boost, and a high-Reputation Captain amplifies it. Conceding a basket resets the run.
 

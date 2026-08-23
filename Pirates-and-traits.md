@@ -90,7 +90,7 @@ Population opinions work differently: they don't get satisfied, they just colour
 
 **Satisfaction** is the pirate's overall opinion of your crew, shown on their card ("content with the crew", "fed up with the crew", ...). It matters a lot:
 
-- It **caps morale**: max morale is satisfaction plus half the pirate's Charisma, so an unhappy pirate can drink all the Rum in the galaxy and stay flat. It also cushions morale losses;
+- It **caps the morale that counts in games**: a pirate's performance floor uses their morale or their satisfaction plus half their Charisma, whichever is lower, so an unhappy pirate can drink all the Rum in the galaxy and still play flat. It also cushions morale losses;
 - It drifts slowly downward every day, and drops faster when a pirate sits out a game, when their morale hits zero, or when salaries go unpaid;
 - Below a low threshold, a pirate can **quit your crew** on any given day, and the chance grows the unhappier they are.
 
