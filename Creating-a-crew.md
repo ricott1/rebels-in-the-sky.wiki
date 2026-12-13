@@ -11,9 +11,11 @@ Pick the planet where your crew will start. Each one hosts different populations
 | Earth                                                 | Moon                                                | Mizu                                                | Frittura                                                    |
 | ----------------------------------------------------- | --------------------------------------------------- | --------------------------------------------------- | ----------------------------------------------------------- |
 | <img src="images/earth.gif" alt="Earth" width="64" /> | <img src="images/moon.gif" alt="Moon" width="64" /> | <img src="images/mizu.gif" alt="Mizu" width="64" /> | <img src="images/frittura.gif" alt="Frittura" width="64" /> |
-| Human                                                 | Human<br>Yardalaim<br>Pupparoll                         | Octopulp                                            | Galdari                                                     |
+| Human                                                 | Human<br>Yardalaim<br>Pupparoll                         | Mostly Octopulp<br>(a few Human, Galdari, Juppa)    | Mostly Galdari<br>(the odd Pupparoll or Octopulp)           |
 
 See [Pirates and traits](Pirates-and-traits#populations) for what each population is good at.
+
+The home planet also decides where in the galaxy you start. Earth and the Moon are in the Sol system, while Mizu and Frittura orbit Proxima d in the Proxima Centauri system. The two systems are far too distant to fly from one to the other, so at the beginning you will only meet the planets of your own system. See [Galaxy](Galaxy) for the map.
 
 <table border="4"><tr><td bgcolor="#374B55">
 <b><it>Attention!</it></b> You can always teleport back to your home planet instantly and for free, so consider this a permanent base.
@@ -27,9 +29,9 @@ Choose from 5 jersey styles and customize your team colors:
 | ------------------------------------- | ----------------------------------- | --------------------------------- | --------------------------------- | ------------------------------------------- |
 | ![Classic](images/jersey_classic.png) | ![Stripe](images/jersey_stripe.png) | ![Fancy](images/jersey_fancy.png) | ![Gilet](images/jersey_gilet.png) | ![Horizontal](images/jersey_horizontal.png) |
 
-Use **r**/**g**/**b** to cycle forward through color presets for each channel (Red, Green, Blue) and **R**/**G**/**B** to cycle backward. There are 35 color presets per channel, so you have plenty of combinations to work with.
+Use **r**/**g**/**b** to cycle forward through color presets for each channel (Red, Green, Blue) and **R**/**G**/**B** to cycle backward. There are 33 color presets per channel, so you have plenty of combinations to work with.
 
-A sixth style (Pirate) can be unlocked later in the game.
+There is also a sixth style, Pirate, which you can't pick: your pirates put it on by themselves whenever the crew is travelling or exploring, and change back into your jersey when they land.
 
 ## 4. Pick a Spaceship
 
@@ -52,7 +54,7 @@ All ships start with a full fuel tank, no storage unit, no shield, and no shoote
 
 ## 5. Hire Your Starting Pirates
 
-You start the whole creation with **90,000 satoshi**, and by now the spaceship has already taken its cut. Whatever is left goes on exactly **5 pirates** from the population on your home planet. Pirates are sorted by hire cost (highest first).
+You start the whole creation with **100,000 satoshi**, and by now the spaceship has already taken its cut. Whatever is left goes on exactly **5 pirates** from the population on your home planet. Pirates are sorted by hire cost (highest first).
 
 Your remaining balance is shown on screen and updates as you select pirates. It turns red if you overspend - you can't proceed with a negative balance. Whatever satoshi you don't spend is lost, so **spend all of it**. After creation your balance resets to 0 regardless.
 

@@ -13,8 +13,11 @@
   <a href="First-steps.html">First steps</a>
   <a href="Asteroids.html">Asteroids</a>
   <a href="Crew-roles.html">Crew roles</a>
+  <a href="Galaxy.html">Galaxy</a>
   <a href="Games.html">Games</a>
   <a href="Pirates-and-traits.html" class="active">Pirates and traits</a>
+  <a href="Playing-online.html">Playing online</a>
+  <a href="Reputation-and-honours.html">Reputation and honours</a>
   <a href="Resources-and-trading.html">Resources and trading</a>
   <a href="Space-adventures.html">Space adventures</a>
   <a href="Space-Cove.html">Space Cove</a>
@@ -77,41 +80,76 @@
 <td>Close Range, Steal, Brawl</td>
 </tr>
 </tbody></table>
-<p>A pirate&#39;s age affects their hiring cost: younger pirates (relative to their population&#39;s lifespan) are more expensive because you&#39;ll get more years out of them. Pirates hit peak performance at about 70% of their lifespan.</p>
+<p>A pirate&#39;s age affects their hiring cost: younger pirates (relative to their population&#39;s lifespan) are more expensive because you&#39;ll get more years out of them. Pirates hit peak performance about 70% of the way through their age range (around 50 for a Human, 13 for an Octopulp).</p>
+<p>Pirates get one year older every 10 real days. Once a pirate is in the last few percent of their age range they can retire at any moment, and a pirate past their maximum age can no longer be hired.</p>
 <h2 id="special-traits">Special Traits</h2>
 <p>Some pirates are born with a special trait. These are rare, make the pirate more valuable, and synergize with specific <a href="Crew-roles.html">crew roles</a>.</p>
 <h3 id="killer">Killer</h3>
 <p>A natural brawler. Killers are better at fighting during games based on their reputation. They also boost the team&#39;s Weapons bonus by 25%, making them a great pick for Engineer.</p>
 <h3 id="relentless">Relentless</h3>
-<p>Never gets fully exhausted. A Relentless pirate&#39;s tiredness caps out at 80% instead of 100%, meaning they can keep going when others need rest. They boost the team&#39;s Tiredness Recovery bonus by 25%, synergizing well with the Doctor role.</p>
+<p>Never gets fully exhausted. A Relentless pirate&#39;s tiredness caps out at 80% instead of 100%, meaning they can keep going when others need rest. The only thing that can still knock them out is Rum: getting <a href="#drinking-and-drunkenness">wasted</a> ignores the cap. They boost the team&#39;s Tiredness Recovery bonus by 25%, synergizing well with the Doctor role.</p>
 <h3 id="showpirate">Showpirate</h3>
 <p>A crowd favorite. Showpirates attract bigger audiences to games based on their personal reputation, and they&#39;re more likely to dunk. They boost the team&#39;s Reputation bonus by 25%, making them a natural fit for Captain.</p>
 <h3 id="spugna">Spugna</h3>
 <img src="images/portal.gif" alt="Portal" width="56" />
 
-<p>A legendary drinker. When a Spugna drinks Rum, their morale instantly goes to maximum. It is said that a drunk Spugna pilot could bring you somewhere unexpected... They can keep drinking even at max morale.</p>
+<p>A legendary drinker. A Spugna gets drunk ten times more slowly than any other pirate, so they can keep drinking for the morale boost with very little risk of passing out, and when they do get wasted they are back on their feet in half the time. It is said that a drunk Spugna pilot could bring you somewhere unexpected...</p>
 <h3 id="crumiro">Crumiro</h3>
 <p>The legendary trait of the Emperor&#39;s crew. Crumiros have a floor on their morale (it won&#39;t drop below 15%) and their tiredness caps at 85%. They work for free and never get fed up enough to leave. However, they cannot be trained and their reputation is fixed at 0. You won&#39;t find these in the wild.</p>
 <h2 id="hiring-pirates">Hiring Pirates</h2>
-<p>Free pirates can be found on planets and hired from the Pirates panel. The hiring cost depends on:</p>
+<p>Free pirates can be found on planets and hired from the Pirates panel (<code>H</code>). The panel has four views, cycled with <code>Tab</code>:</p>
+<table>
+<thead>
+<tr>
+<th>View</th>
+<th>Shows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>All</td>
+<td>Every pirate you know of</td>
+</tr>
+<tr>
+<td>Free pirates</td>
+<td>Every pirate without a crew, anywhere in the galaxy</td>
+</tr>
+<tr>
+<td>Open for trade</td>
+<td>Pirates of the other crews on your planet, which you can <a href="#trading-pirates">trade</a> for</td>
+</tr>
+<tr>
+<td>Own team</td>
+<td>Your own crew</td>
+</tr>
+</tbody></table>
+<p>Since v1.9.0 the Free pirates view lists the free agents of the whole galaxy, not just the ones on your planet, so you can find a pirate first and then go and get them. The only ones left out are those sitting in another crew&#39;s <a href="Space-Cove.html">Space Cove</a> tavern, which only that crew can hire.</p>
+<p>To hire a pirate your crew has to be on the same planet, with a free spot on the <a href="Spaceships.html">spaceship</a> and enough Satoshi. The hiring cost depends on:</p>
 <ul>
 <li>The pirate&#39;s average skill level (this dominates everything else)</li>
 <li>How good their best court positions are - a specialist who fits somewhere is worth more than a generalist who fits nowhere</li>
-<li>Their age relative to their population&#39;s lifespan (younger costs more, past their peak costs less)</li>
+<li>Their age relative to their population&#39;s lifespan (younger costs more, past their peak costs less). The premium for youth is bigger the higher the pirate&#39;s potential</li>
 <li>Their reputation, and whether they have a special trait (special-trait pirates cost more, scaled by their reputation)</li>
 </ul>
-<p>Your team&#39;s reputation doesn&#39;t affect hiring costs. Hiring resets a pirate&#39;s morale and satisfaction to a happy starting point, and reveals their whole card at once.</p>
-<p>You can&#39;t hire or fire anyone while your crew is playing a game.</p>
+<p>Your team&#39;s reputation doesn&#39;t affect hiring costs. A newly hired pirate starts out reasonably happy with the crew and with at least 50% morale, and their whole card is revealed at once. They join as a Mozzo.</p>
+<p>You can&#39;t hire while your crew is playing a game, travelling, or exploring. You can&#39;t fire a pirate (<code>F</code>) while the crew is playing a game, confirmed in a tournament, or away from a planet.</p>
+<h2 id="trading-pirates">Trading pirates</h2>
+<p>You can swap one of your pirates for a pirate of another crew, one for one, as long as both crews are on the same planet and neither is playing a game or is in a tournament. In the Pirates panel:</p>
+<ol>
+<li>Select the pirate you want from the other crew and lock their card with <code>L</code>;</li>
+<li>Select the pirate of yours that you offer in exchange;</li>
+<li>Press <code>P</code> to propose the trade.</li>
+</ol>
+<p>A local crew answers on the spot: it accepts if your pirate is worth at least as much as theirs (going by hiring cost), and refuses otherwise. An offer to a network crew is sent to the other player, who can accept or decline it from the Requests view of the Swarm panel. That is also where the offers you receive show up. See <a href="Playing-online.html">Playing online</a>.</p>
 <h2 id="scouting">Scouting</h2>
 <p>You don&#39;t automatically see everything about a pirate outside your own crew. Their card is partly hidden until you&#39;ve <strong>scouted</strong> them, and each pirate has their own scouting level that rises the more you learn about them.</p>
-<p>The five category star ratings (Athletics, Offense, Defense, Technical, Mental) are always visible. Hidden until scouted are:</p>
+<p>A pirate&#39;s overall star rating and their reputation are always visible. Hidden until scouted are:</p>
 <ul>
 <li><strong>Individual skill values</strong>, which show as <code>--</code>. They are revealed a few at a time, in an order that&#39;s random but fixed per pirate, until the whole card is exposed;</li>
 <li><strong>Court position fitness</strong>, revealed best-position-first: you learn where a pirate shines before you learn where they&#39;re useless;</li>
-<li><strong>Potential</strong>, shown as a range of tiers (from <em>washed-up</em> to <em>galactic talent</em>) that narrows as you scout, down to a single tier when you know them fully;</li>
 <li><strong>Special traits</strong>, which stay hidden until the pirate is about half scouted.</li>
 </ul>
-<p>Your own crew is always fully scouted, and hiring a pirate reveals everything about them at once. For everyone else, scouting builds up in a few ways:</p>
+<p><strong>Potential</strong> is never shown for other pirates: you only see it, as a star rating, on the cards of your own crew.</p>
+<p>The pirates you start with and the ones you hire are fully scouted: hiring a pirate reveals everything about them at once. For everyone else, scouting builds up in a few ways:</p>
 <ul>
 <li><strong>Reputation</strong>: well-known pirates start out more scouted, so a famous free agent already shows more than an unknown one;</li>
 <li><strong>Playing games</strong>: every game against a team scouts that team&#39;s pirates a little, at a rate set by your Pilot&#39;s <a href="Crew-roles.html#pilot">Scouting bonus</a> - a better Pilot learns opponents faster;</li>
@@ -121,21 +159,21 @@
 <p>Every pirate in your crew is paid once a day out of your treasury, and the info subpanel shows the daily total (in red if you can&#39;t cover it). A pirate&#39;s salary scales with what they&#39;d cost to hire, their average skill, their reputation, and how much they <a href="#opinions-and-satisfaction">care about gold</a> - a greedy star is the most expensive thing you can own.</p>
 <p>If your balance doesn&#39;t cover the bill, the game takes whatever you have and every unpaid pirate loses satisfaction, in proportion to how much of the payroll you missed. Keep playing games: gate receipts are what pays the crew. <a href="#crumiro">Crumiros</a> work for free.</p>
 <h2 id="opinions-and-satisfaction">Opinions and satisfaction</h2>
-<p>Every pirate is born with a few strong opinions (up to four) about the galaxy: <strong>space</strong>, <strong>drinking</strong>, <strong>games</strong>, <strong>gold</strong>, and the various <a href="#populations">populations</a> - Galdari in particular tend to look down on everyone else, humans included. Their card lists what they really like and really dislike.</p>
+<p>Every pirate is born with a few strong opinions (up to four) about the galaxy: <strong>space</strong>, <strong>drinking</strong>, <strong>games</strong>, <strong>gold</strong>, and the various <a href="#populations">populations</a> - Galdari in particular tend to look down on everyone else, humans included. The cards of your own pirates list what they like and dislike, and how strongly.</p>
 <p>Doing something a pirate cares about &quot;satisfies&quot; that opinion and makes them happier with the crew:</p>
 <ul>
 <li>Playing a game satisfies <strong>games</strong>;</li>
 <li>Drinking Rum satisfies <strong>drinking</strong>;</li>
 <li>Getting a Kg of Gold (<code>g</code> from the pirate&#39;s card, costs 1 Gold) satisfies <strong>gold</strong>, and so does getting paid on time;</li>
-<li>Exploring or going on a <a href="Space-adventures.html">space adventure</a> satisfies <strong>space</strong>.</li>
+<li>Finishing an exploration or a trip between planets satisfies <strong>space</strong>, and so does coming back from a <a href="Space-adventures.html">space adventure</a> with a new asteroid. Teleporting doesn&#39;t count, and neither does an adventure that finds nothing.</li>
 </ul>
-<p>Repeating the same thing twice in a row does little: an opinion only pays out in full once it hasn&#39;t been touched for about a day. And a pirate who <em>dislikes</em> something gets unhappier when you make them do it - dragging a homebody on adventure after adventure is not a favour.</p>
-<p>Population opinions work differently: they don&#39;t get satisfied, they just colour how pirates treat each other. On the court, a pirate passes more often to teammates from a population they like, and freezes out the ones they don&#39;t.</p>
+<p>Repeating the same thing twice in a row does little: an opinion only pays out in full once it hasn&#39;t been touched for about a day. The more a pirate likes something, the more it pays, and one who merely dislikes it still gets a little out of it. Only a pirate who truly <em>hates</em> something gets unhappier when you make them do it - dragging that kind of homebody on trip after trip is not a favour.</p>
+<p>Population opinions work differently: they don&#39;t get satisfied, they just colour how pirates treat each other. On the court, a pirate passes more often to teammates from a population they like, and less often to the ones they don&#39;t.</p>
 <p><strong>Satisfaction</strong> is the pirate&#39;s overall opinion of your crew, shown on their card (&quot;content with the crew&quot;, &quot;fed up with the crew&quot;, ...). It matters a lot:</p>
 <ul>
 <li>It <strong>caps the morale that counts in games</strong>: a pirate&#39;s performance floor uses their morale or their satisfaction plus half their Charisma, whichever is lower, so an unhappy pirate can drink all the Rum in the galaxy and still play flat. It also cushions morale losses;</li>
 <li>It drifts slowly downward every day, and drops faster when a pirate sits out a game, when their morale hits zero, or when salaries go unpaid;</li>
-<li>Below a low threshold, a pirate can <strong>quit your crew</strong> on any given day, and the chance grows the unhappier they are.</li>
+<li>Below a low threshold (20% satisfaction), a pirate can <strong>quit your crew</strong> at any moment, and the chance grows the unhappier they are. It is not a slow risk: a pirate left that unhappy is almost sure to be gone within a day. They won&#39;t walk out while the crew is travelling, playing a game, or in a tournament.</li>
 </ul>
 <p>Firing a pirate leaves a grudge: they remember how they felt about your crew, minus a hefty malus. Pirates remember their old crews in general, so a pirate you rehire picks up roughly where you left off (plus a small honeymoon bonus).</p>
 <h2 id="training">Training</h2>
@@ -146,16 +184,18 @@
 <li><strong>Defense</strong>: Steal, Block, Perimeter, Interior</li>
 <li><strong>Technical</strong>: Passing, Handling, Post Moves, Rebounds</li>
 <li><strong>Mental</strong>: Vision, Aggression, Intuition, Charisma</li>
-<li><strong>A court position</strong>: pushes that position&#39;s fitness instead of raw skills</li>
+<li><strong>A court position</strong>: builds that position&#39;s fitness faster, and spreads the skill training according to what the position needs</li>
+<li><strong>General</strong>: no focus, everything trains at the normal rate</li>
 </ul>
-<p>Training speed is affected by the <a href="Crew-roles.html#doctor">Doctor&#39;s Training bonus</a>, and by how far the pirate still is from their potential. Gains are applied once a day with a bit of randomness on top, so two identical days won&#39;t give identical results. Skills also decay slightly every day, faster for old pirates, so a crew that never plays slowly rots.</p>
+<p>A focus is a trade-off: the skills in focus train about one and a half times as fast, and all the others train about a quarter slower.</p>
+<p>Training speed is affected by the <a href="Crew-roles.html#doctor">Doctor&#39;s Training bonus</a>, and by how far the pirate still is from their potential. Gains are applied once a day with a bit of randomness on top, so two identical days won&#39;t give identical results, and a skill can&#39;t grow by more than 0.3 points a day. <a href="Tournaments.html">Tournament</a> games train less than half as much as regular ones. Skills also decay slightly every day, faster for old pirates, so a crew that never plays slowly rots.</p>
 <h2 id="drinking-and-drunkenness">Drinking and drunkenness</h2>
 <p>Pirates can drink rum to keep their spirits up. From a pirate&#39;s panel, the <strong>Drink</strong> action (<code>D</code>) downs one liter of <a href="Resources-and-trading.html">Rum</a> for a big morale boost, but it also raises that pirate&#39;s <strong>drunkenness</strong>.</p>
-<p>The drunker a pirate is, the higher the chance the next drink leaves them <strong>wasted</strong>: their tiredness shoots straight to maximum and they pass out drunk. They recover no tiredness while drunk, so they stay knocked out until they sober up, after which their tiredness wears off as usual. High Stamina pirates hold their liquor better and get wasted less often. Drunkenness otherwise wears off slowly over time.</p>
+<p>The drunker a pirate is, the higher the chance the next drink leaves them <strong>wasted</strong>: their tiredness shoots straight to maximum and they pass out drunk. They recover no tiredness while drunk, so they stay knocked out until they sober up, after which their tiredness wears off as usual. Sobering up from wasted takes about 10 hours, less with a good <a href="Crew-roles.html#doctor">Doctor</a>, whose Recovery bonus speeds it up. High Stamina pirates hold their liquor better and get wasted less often. Drunkenness otherwise wears off slowly over time. Neither drunkenness nor tiredness wears off while the crew is in a game or in a tournament.</p>
 <p>Drunkenness matters in games too: drunk pirates on the court raise the chance of a <a href="Games.html#brawls">brawl</a> breaking out, so a tipsy lineup is a rowdy one.</p>
 <p>Pirates also drink on their own, without asking you. While the crew is idle (not in a game or a tournament), someone will occasionally raid the Rum stock, and the pirates who love drinking are the likeliest culprits.</p>
 <p>The same happens during games: your team&#39;s <a href="Games.html#in-game-drinking-r">in-game drinking</a> setting controls how much rum the crew brings to a match and how readily benched pirates take a swig, with low-morale pirates and heavy drinkers going first. The usual wasted risk applies, so a pirate can drink themselves out of the rest of the game.</p>
-<p>The <a href="#spugna">Spugna</a> trait is the exception. Spugnas get drunk ten times more slowly, their morale jumps straight to maximum whenever they drink, and a Spugna <strong>Pilot</strong> who gets wasted while travelling or exploring can open a portal to a random planet.</p>
+<p>The <a href="#spugna">Spugna</a> trait is the exception. Spugnas get drunk ten times more slowly, sober up from wasted in half the time, and a Spugna <strong>Pilot</strong> who gets wasted while travelling or exploring can open a portal to a random planet.</p>
 </main>
 </body>
 </html>

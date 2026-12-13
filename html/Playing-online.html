@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playing online - Rebels in the Sky Wiki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="nav-title" href="index.html">Rebels in the Sky</a>
+  <a href="Creating-a-crew.html">Creating a crew</a>
+  <a href="First-steps.html">First steps</a>
+  <a href="Asteroids.html">Asteroids</a>
+  <a href="Crew-roles.html">Crew roles</a>
+  <a href="Galaxy.html">Galaxy</a>
+  <a href="Games.html">Games</a>
+  <a href="Pirates-and-traits.html">Pirates and traits</a>
+  <a href="Playing-online.html" class="active">Playing online</a>
+  <a href="Reputation-and-honours.html">Reputation and honours</a>
+  <a href="Resources-and-trading.html">Resources and trading</a>
+  <a href="Space-adventures.html">Space adventures</a>
+  <a href="Space-Cove.html">Space Cove</a>
+  <a href="Spaceships.html">Spaceships</a>
+  <a href="Tournaments.html">Tournaments</a>
+</nav>
+<main>
+<p>Rebels in the sky is an offline-first game: your crew and your galaxy live on your computer, and everything works with no connection. When you are online, the game also joins a P2P network of other players, and their crews show up in your galaxy next to the local ones.</p>
+<h2 id="getting-connected">Getting connected</h2>
+<p>There is nothing to set up. The game connects to the network when it starts, and your crew is shared with the other players that are online.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>-l</code></td>
+<td>Start with networking disabled</td>
+</tr>
+<tr>
+<td><code>-p &lt;port&gt;</code></td>
+<td>Use a different network port (the default is 37202)</td>
+</tr>
+<tr>
+<td><code>-s &lt;ip&gt;</code></td>
+<td>Connect through a different seed node</td>
+</tr>
+<tr>
+<td><code>-f</code></td>
+<td>Don&#39;t generate the local computer-controlled crews, for a galaxy of real players only</td>
+</tr>
+</tbody></table>
+<p>You can also try the game without installing it, with <code>ssh frittura.org</code>.</p>
+<h2 id="the-swarm-panel">The Swarm panel</h2>
+<p>The Swarm panel is your window on the network. It lists the peers you are connected to and has four views, cycled with <code>Tab</code>:</p>
+<table>
+<thead>
+<tr>
+<th>View</th>
+<th>Shows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chat</td>
+<td>The chat of the network. Just type and press <code>Enter</code> to send a message to everybody</td>
+</tr>
+<tr>
+<td>Requests</td>
+<td>The challenges and the trade offers you sent and received, with the buttons to accept or decline them</td>
+</tr>
+<tr>
+<td>Log</td>
+<td>What is happening on the network</td>
+</tr>
+<tr>
+<td>Ranking</td>
+<td>The top 10 crews by Elo, which goes up and down with the results of the games against other players, and the top 20 pirates by reputation</td>
+</tr>
+</tbody></table>
+<p>The crews of the other players are listed in the Crews panel (its <strong>From swarm</strong> view shows only them), their pirates in the Pirates panel, and their asteroids in the Galaxy panel. Network crews are shown in a different colour from the local ones.</p>
+<h2 id="what-you-can-do-with-other-players">What you can do with other players</h2>
+<table>
+<thead>
+<tr>
+<th>Activity</th>
+<th>What it takes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="Games.html#starting-a-game">Games</a></td>
+<td>Both crews on the same planet with at least 5 pirates. Challenge from the Crews panel (<code>C</code>), and the other player accepts from the Requests view</td>
+</tr>
+<tr>
+<td><a href="Pirates-and-traits.html#trading-pirates">Trading pirates</a></td>
+<td>Both crews on the same planet. Propose from the Pirates panel (<code>P</code>), and the other player accepts from the Requests view</td>
+</tr>
+<tr>
+<td><a href="Space-adventures.html#flying-with-another-crew">Space adventures together</a></td>
+<td>Both crews on the same planet. One starts an open adventure, the other joins it from the launch popup</td>
+</tr>
+<tr>
+<td><a href="Space-Cove.html">Space Coves</a></td>
+<td>Build one to open your asteroid to visitors, or travel to the coves of other crews</td>
+</tr>
+<tr>
+<td><a href="Tournaments.html">Tournaments</a></td>
+<td>A crew with a Stadium in its cove organizes, the others register at that cove</td>
+</tr>
+</tbody></table>
+<p>Almost everything needs the two crews to be <strong>on the same planet</strong>, so playing together starts with agreeing in the chat on where to meet. Crews from different star systems can&#39;t fly to each other (see <a href="Galaxy.html#travelling">Galaxy</a>): for them the meeting point is a Space Cove whose owner allows external teleports, or the other side of a lucky portal.</p>
+<h2 id="game-versions">Game versions</h2>
+<p>The games you play with another crew are simulated on both computers, and both must get the same result. For this reason the two players need compatible versions of the game:</p>
+<table>
+<thead>
+<tr>
+<th>Activity</th>
+<th>Versions must match on</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Challenges and games</td>
+<td>Major and minor number (any v1.9.x with any other v1.9.x)</td>
+</tr>
+<tr>
+<td>Space adventures together</td>
+<td>Major and minor number</td>
+</tr>
+<tr>
+<td>Tournaments</td>
+<td>The exact version. Tournaments organized on a different version are not shown at all</td>
+</tr>
+</tbody></table>
+<p>If you can&#39;t challenge someone or you don&#39;t see a tournament everybody is talking about, check that you are on the latest release.</p>
+<h2 id="being-online-at-the-right-time">Being online at the right time</h2>
+<ul>
+<li>A challenge or a trade offer needs the other player to be online to answer it, unless they turned on automatic acceptance of <a href="Games.html#starting-a-game">network challenges</a>;</li>
+<li>A shared space adventure runs on the host&#39;s computer in real time, so both players are there from start to finish. If the connection drops for more than 5 seconds, the guest is sent home with its cargo;</li>
+<li>For a tournament, both the organizer and the registered crews must be online at the moment registrations close. See <a href="Tournaments.html#registering-and-getting-a-spot">Tournaments</a>.</li>
+</ul>
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Say hello in the chat. It is the easiest way to find someone to play with and to agree on a planet;</li>
+<li>A <a href="Asteroids.html#teleportation-pad">Teleportation Pad</a> network makes it much easier to show up where the others are;</li>
+<li>If you own a Space Cove and want visitors, tick <strong>Allow external teleport</strong> in its Teleportation Pad panel, so other crews can reach you without a long flight.</li>
+</ul>
+</main>
+</body>
+</html>

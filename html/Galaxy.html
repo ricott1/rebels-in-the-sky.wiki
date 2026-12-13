@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galaxy - Rebels in the Sky Wiki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="nav-title" href="index.html">Rebels in the Sky</a>
+  <a href="Creating-a-crew.html">Creating a crew</a>
+  <a href="First-steps.html">First steps</a>
+  <a href="Asteroids.html">Asteroids</a>
+  <a href="Crew-roles.html">Crew roles</a>
+  <a href="Galaxy.html" class="active">Galaxy</a>
+  <a href="Games.html">Games</a>
+  <a href="Pirates-and-traits.html">Pirates and traits</a>
+  <a href="Playing-online.html">Playing online</a>
+  <a href="Reputation-and-honours.html">Reputation and honours</a>
+  <a href="Resources-and-trading.html">Resources and trading</a>
+  <a href="Space-adventures.html">Space adventures</a>
+  <a href="Space-Cove.html">Space Cove</a>
+  <a href="Spaceships.html">Spaceships</a>
+  <a href="Tournaments.html">Tournaments</a>
+</nav>
+<main>
+<p>The galaxy is made of two star systems orbiting the black hole Sagittarius: <strong>Sol</strong> and <strong>Proxima Centauri</strong>. Crews live, trade, and play on their planets and moons, and settle the <a href="Asteroids.html">asteroids</a> around them.</p>
+<p>The Galaxy panel is the map. Move between the bodies with <code>↑</code>/<code>↓</code>, zoom in with <code>Enter</code> and out with <code>Backspace</code>. Zooming in on a planet shows its resources, the crews that are there, and its best free pirates.</p>
+<h2 id="planets">Planets</h2>
+<p>Every planet has its own populations and its own amount of each resource, on a scale from 0 to 20 (shown as stars in the Galaxy panel, one star for every 4 points).</p>
+<h3 id="sol-system">Sol system</h3>
+<table>
+<thead>
+<tr>
+<th>Planet</th>
+<th>Orbits</th>
+<th>Populations</th>
+<th>Gold</th>
+<th>Scraps</th>
+<th>Fuel</th>
+<th>Rum</th>
+<th>Asteroid chance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Earth</td>
+<td>Sol</td>
+<td>Human 18</td>
+<td>1</td>
+<td>16</td>
+<td>0</td>
+<td>4</td>
+<td>7.5%</td>
+</tr>
+<tr>
+<td>Moon</td>
+<td>Earth</td>
+<td>Human 10, Yardalaim 5, Pupparoll 3</td>
+<td>0</td>
+<td>11</td>
+<td>2</td>
+<td>3</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Mars</td>
+<td>Sol</td>
+<td>Polpett 8, Human 6</td>
+<td>1</td>
+<td>5</td>
+<td>6</td>
+<td>0</td>
+<td>7.5%</td>
+</tr>
+<tr>
+<td>Phobos</td>
+<td>Mars</td>
+<td>Human 5, Polpett 4, Pupparoll 1</td>
+<td>4</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Deimos</td>
+<td>Mars</td>
+<td>Polpett 7, Human 1, Yardalaim 1, Pupparoll 1</td>
+<td>0</td>
+<td>2</td>
+<td>14</td>
+<td>2</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Jupiter</td>
+<td>Sol</td>
+<td>Yardalaim 8, Human 3</td>
+<td>1</td>
+<td>7</td>
+<td>12</td>
+<td>0</td>
+<td>14.3%</td>
+</tr>
+<tr>
+<td>Saturn</td>
+<td>Sol</td>
+<td>Juppa 6, Human 3, Yardalaim 2</td>
+<td>2</td>
+<td>12</td>
+<td>8</td>
+<td>0</td>
+<td>12.9%</td>
+</tr>
+<tr>
+<td>Uranus</td>
+<td>Sol</td>
+<td>Juppa 9, Human 1</td>
+<td>2</td>
+<td>6</td>
+<td>4</td>
+<td>0</td>
+<td>10.5%</td>
+</tr>
+</tbody></table>
+<h3 id="proxima-centauri-system">Proxima Centauri system</h3>
+<table>
+<thead>
+<tr>
+<th>Planet</th>
+<th>Orbits</th>
+<th>Populations</th>
+<th>Gold</th>
+<th>Scraps</th>
+<th>Fuel</th>
+<th>Rum</th>
+<th>Asteroid chance</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Proxima b</td>
+<td>Proxima Centauri</td>
+<td>Yardalaim 6, Polpett 5</td>
+<td>1</td>
+<td>11</td>
+<td>1</td>
+<td>2</td>
+<td>4.5%</td>
+</tr>
+<tr>
+<td>Proxima d</td>
+<td>Proxima Centauri</td>
+<td>Polpett 6, Juppa 5, Human 1</td>
+<td>1</td>
+<td>8</td>
+<td>5</td>
+<td>1</td>
+<td>1.5%</td>
+</tr>
+<tr>
+<td>Frittura</td>
+<td>Proxima d</td>
+<td>Galdari 16, Pupparoll 1, Octopulp 1</td>
+<td>2</td>
+<td>4</td>
+<td>1</td>
+<td>10</td>
+<td>4.5%</td>
+</tr>
+<tr>
+<td>Mizu</td>
+<td>Proxima d</td>
+<td>Octopulp 13, Human 2, Galdari 2, Juppa 1</td>
+<td>4</td>
+<td>3</td>
+<td>8</td>
+<td>2</td>
+<td>2.3%</td>
+</tr>
+</tbody></table>
+<p>What the columns mean for you:</p>
+<ul>
+<li><strong>Populations</strong> are the people living on the planet. The free pirates you find there come from these <a href="Pirates-and-traits.html#populations">populations</a>, in the same proportions. The more people a planet has, the more fans come to the <a href="Games.html#money-and-fans">games</a> played there, the smaller the cut its market takes, and the more often an exploration finds free pirates. Pirates also get a morale boost when they play in front of their own people;</li>
+<li><strong>Resources</strong> set the <a href="Resources-and-trading.html#trading-at-the-market">market prices</a> (the more a planet has of something, the cheaper it is there) and what an <a href="#exploration">exploration</a> brings back. The amount of Gold also sets how often Gold fragments drop in <a href="Space-adventures.html">space adventures</a> around the planet;</li>
+<li><strong>Asteroid chance</strong> is the chance that an exploration discovers an <a href="Asteroids.html">asteroid</a> when you don&#39;t own any yet. It goes down with every asteroid you own. Around every planet that has a chance at all, a space adventure makes an asteroid appear after about 90 seconds. &quot;None&quot; means no asteroid can be found there in either way.</li>
+</ul>
+<h2 id="travelling">Travelling</h2>
+<p>Select a planet in the Galaxy panel and press <code>T</code> to fly there. The button shows how long the trip takes, and hovering it shows the distance and the fuel needed.</p>
+<ul>
+<li><strong>Time</strong>: 10 minutes for take-off and landing, plus the distance divided by the <a href="Spaceships.html">spaceship</a>&#39;s speed. Your Pilot&#39;s Spaceship Speed bonus then divides the total;</li>
+<li><strong>Fuel</strong>: the ship burns fuel for the whole flight. If a full tank isn&#39;t enough for the trip, the planet is too far for your ship;</li>
+<li><strong>Cargo</strong>: a loaded hold makes the ship <a href="Spaceships.html#cargo-weight">slower and thirstier</a>, so the same trip takes longer and costs more fuel.</li>
+</ul>
+<p>You can&#39;t set off while the crew is playing a game, is in a tournament, or has the ship in the shipyard. While you are in flight there is no market, no hiring, and no games. When you land, your crew gains some reputation (more for longer trips) and the pirates who love space are <a href="Pirates-and-traits.html#opinions-and-satisfaction">satisfied</a>.</p>
+<p>Distances between the planets of the same system, in AU:</p>
+<table>
+<thead>
+<tr>
+<th>Sol</th>
+<th>Earth</th>
+<th>Mars</th>
+<th>Jupiter</th>
+<th>Saturn</th>
+<th>Uranus</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Earth</strong></td>
+<td>-</td>
+<td>0.67</td>
+<td>1.00</td>
+<td>1.33</td>
+<td>1.63</td>
+</tr>
+<tr>
+<td><strong>Mars</strong></td>
+<td>0.67</td>
+<td>-</td>
+<td>0.46</td>
+<td>0.67</td>
+<td>0.96</td>
+</tr>
+<tr>
+<td><strong>Jupiter</strong></td>
+<td>1.00</td>
+<td>0.46</td>
+<td>-</td>
+<td>0.33</td>
+<td>0.63</td>
+</tr>
+<tr>
+<td><strong>Saturn</strong></td>
+<td>1.33</td>
+<td>0.67</td>
+<td>0.33</td>
+<td>-</td>
+<td>0.38</td>
+</tr>
+<tr>
+<td><strong>Uranus</strong></td>
+<td>1.63</td>
+<td>0.96</td>
+<td>0.63</td>
+<td>0.38</td>
+<td>-</td>
+</tr>
+</tbody></table>
+<p>In the Proxima Centauri system, Proxima b and Proxima d are 1.88 AU apart.</p>
+<p>Moons and asteroids are next door to the body they orbit. A hop between a planet and its moon, between two moons of the same planet (Phobos and Deimos, Mizu and Frittura), or to an asteroid of that planet takes little more than the 10 minutes of take-off and landing, and about 1 unit of fuel. A moon is as far from the other planets as its own planet is.</p>
+<p>Flights between planets are long. With an empty hold and no Pilot bonus, a starting ship needs 6 to 8 days to cover 1 AU (see the <a href="Spaceships.html">starting ships</a> for their speed and range), but the game catches up on the time that passed while it was closed, so you don&#39;t have to keep it running. Better engines and a good Pilot cut that down a lot.</p>
+<table border="4"><tr><td bgcolor="#374B55">
+<b><it>Attention!</it></b> Sol and Proxima Centauri are 0.625 light years apart, which is far beyond the range of any spaceship. You can't fly from one system to the other: the only ways across are teleportation and portals.
+</td></tr></table>
+
+<h2 id="teleporting">Teleporting</h2>
+<p>Teleporting is instant and burns no fuel. When a destination can be reached this way and you have the Rum for it, the Travel button (<code>T</code>) turns into a Teleport button. Your crew has to be on a planet to use it, and it can go to:</p>
+<table>
+<thead>
+<tr>
+<th>Destination</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Your home planet</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>One of your asteroids with a <a href="Asteroids.html#teleportation-pad">Teleportation Pad</a></td>
+<td>1 Rum per crew member</td>
+</tr>
+<tr>
+<td>Another crew&#39;s <a href="Space-Cove.html">Space Cove</a>, if its owner allows external teleports</td>
+<td>1 Rum per crew member</td>
+</tr>
+</tbody></table>
+<p>The other shortcut is a portal: a <a href="Pirates-and-traits.html#spugna">Spugna</a> Pilot who gets wasted while the crew is travelling or exploring can open one, and it takes the ship to a random inhabited planet in a few seconds. It can be in the other star system. Remember that the way back home is always free.</p>
+<h2 id="exploration">Exploration</h2>
+<p>Exploring sends the crew to scavenge around the planet it is on. Start it with <code>x</code> from the Info view of the My Team panel.</p>
+<ul>
+<li>It takes <strong>8 hours</strong> and burns 8 hours&#39; worth of fuel, paid when you leave. It doesn&#39;t tire the crew;</li>
+<li>The ship must have at least 1 point of durability, and the crew can&#39;t be in a game, in a tournament, or waiting for a ship upgrade;</li>
+<li>The crew comes back with Gold, Scraps, Fuel, and Rum, depending on what the planet has. Richness counts a lot: every 2 extra points double what you can expect to find. Your Pilot&#39;s Scouting bonus multiplies it. Where a planet has just 1 point of something, you only find it with a good Pilot;</li>
+<li>The loot is loaded starting from the most valuable resource. Whatever doesn&#39;t fit in the hold (or in the tank, for Fuel) is left behind;</li>
+<li>You may find <strong>free pirates</strong>, who then wait on the planet to be hired. They tend to be more promising than the average free agent. On the most populated planets (Earth, the Moon, Mizu, Frittura) two explorations out of three find one or two of them, elsewhere about one in five (a bit more around Mars);</li>
+<li>You may discover an <strong>asteroid</strong> (see the table above);</li>
+<li>The pirates who love space are satisfied.</li>
+</ul>
+<h2 id="tips">Tips</h2>
+<ul>
+<li>Check the resources of a planet before exploring it: Earth is the place for Scraps, Deimos and Jupiter for Fuel, Frittura for Rum, Mizu and Phobos for Gold;</li>
+<li>Fill the tank before leaving on a long trip, and travel light;</li>
+<li>If you started on the Moon, your nearest asteroids are around Earth, a short hop away;</li>
+<li>A network of <a href="Asteroids.html#teleportation-pad">Teleportation Pads</a> turns week-long flights into instant jumps. Getting an asteroid around a far planet is worth the first long trip.</li>
+</ul>
+</main>
+</body>
+</html>
